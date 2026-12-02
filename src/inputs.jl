@@ -445,7 +445,7 @@ end
 
 Return the inflow time series for the given subscenario.
 """
-function time_series_inflow(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_inflow(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if is_ex_post_problem(run_time_options)
         if read_ex_post_inflow_file(inputs)
             if isnothing(subscenario)
@@ -472,7 +472,7 @@ end
 
 Return the demand time series for the given subscenario.
 """
-function time_series_demand(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_demand(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if is_ex_post_problem(run_time_options)
         if read_ex_post_demand_file(inputs)
             if isnothing(subscenario)
@@ -497,7 +497,7 @@ end
 
 Return the renewable generation time series for the given subscenario.
 """
-function time_series_renewable_generation(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_renewable_generation(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if is_ex_post_problem(run_time_options)
         if read_ex_post_renewable_file(inputs)
             if isnothing(subscenario)
@@ -782,11 +782,11 @@ Return the hydro opportunity cost time series.
 time_series_hydro_opportunity_cost(inputs) = inputs.time_series.hydro_opportunity_cost
 
 """
-    time_series_inflow_noise(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+    time_series_inflow_noise(inputs, run_time_options; subscenario::Optional{Int} = nothing)
 
 Return the inflow noise time series.
 """
-function time_series_inflow_noise(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_inflow_noise(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if read_inflow_from_file(inputs)
         error("Inflow noise is not available when 'read_inflow_from_file' is set to true.")
     end

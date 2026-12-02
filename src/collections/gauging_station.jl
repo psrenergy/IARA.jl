@@ -25,12 +25,12 @@ Collection representing the gauging stations in the system.
     inflow_initial_state::Matrix{Float64} = Matrix{Float64}(undef, 0, 0)
     inflow_initial_state_variation_type::Vector{GaugingStation_InflowInitialStateVariationType.T} = []
 
-    inflow_noise_ex_ante_file::Union{String, Nothing} = nothing
-    inflow_noise_ex_post_file::Union{String, Nothing} = nothing
-    parp_coefficients_file::Union{String, Nothing} = nothing
-    inflow_period_average_file::Union{String, Nothing} = nothing
-    inflow_period_std_dev_file::Union{String, Nothing} = nothing
-    inflow_initial_state_by_scenario_file::Union{String, Nothing} = nothing
+    inflow_noise_ex_ante_file::Optional{String} = nothing
+    inflow_noise_ex_post_file::Optional{String} = nothing
+    parp_coefficients_file::Optional{String} = nothing
+    inflow_period_average_file::Optional{String} = nothing
+    inflow_period_std_dev_file::Optional{String} = nothing
+    inflow_initial_state_by_scenario_file::Optional{String} = nothing
 end
 
 # ---------------------------------------------------------------------

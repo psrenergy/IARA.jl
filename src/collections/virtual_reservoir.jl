@@ -19,8 +19,8 @@ Collection representing the virtual reservoir.
     asset_owner_indices::Vector{Vector{Int}} = []
     asset_owners_inflow_allocation::Vector{Vector{Float64}} = []
     asset_owners_initial_energy_account_share::Vector{Vector{Float64}} = []
-    quantity_bid_file::Union{String, Nothing} = nothing
-    price_bid_file::Union{String, Nothing} = nothing
+    quantity_bid_file::Optional{String} = nothing
+    price_bid_file::Optional{String} = nothing
     # caches
     initial_energy_account::Vector{Vector{Float64}} = []
     water_to_energy_factors::Vector{Vector{Float64}} = []

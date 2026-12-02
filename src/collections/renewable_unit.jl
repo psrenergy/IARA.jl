@@ -20,16 +20,16 @@ Renewable units are high-level data structures that represent non-dispatchable e
 @collection @kwdef mutable struct RenewableUnit <: AbstractCollection
     label::Vector{String} = []
     existing::Vector{RenewableUnit_Existence.T} = []
-    max_generation::Vector{Union{Float64, Nothing}} = []
-    om_cost::Vector{Union{Float64, Nothing}} = []
-    curtailment_cost::Vector{Union{Float64, Nothing}} = []
-    technology_type::Vector{Union{Int, Nothing}} = []
+    max_generation::Vector{Optional{Float64}} = []
+    om_cost::Vector{Optional{Float64}} = []
+    curtailment_cost::Vector{Optional{Float64}} = []
+    technology_type::Vector{Optional{Int}} = []
     # index of the bus to which the renewable unit belongs in the collection Bus
     bus_index::Vector{Int} = []
     # index of the bidding group to which the renewable unit belongs in the collection BiddingGroup
     bidding_group_index::Vector{Int} = []
-    generation_ex_ante_file::Union{String, Nothing} = nothing
-    generation_ex_post_file::Union{String, Nothing} = nothing
+    generation_ex_ante_file::Optional{String} = nothing
+    generation_ex_post_file::Optional{String} = nothing
 end
 
 # ---------------------------------------------------------------------
@@ -123,7 +123,7 @@ Required arguments:
 
 Optional arguments:
 
-  - `technology_type::Union{Int, Nothing}`: Technology type of the renewable unit
+  - `technology_type::Optional{Int}`: Technology type of the renewable unit
   - `biddinggroup_id::Int64`: Bidding group of the renewable unit
   - `bus_id::Int64`: Bus of the renewable unit
 

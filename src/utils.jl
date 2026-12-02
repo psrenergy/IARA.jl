@@ -389,7 +389,7 @@ function link_time_series_to_file(
     table_name::String;
     kwargs...,
 )
-    paths = Dict{String, Union{String, Nothing}}(String(column) => file for (column, file) in kwargs)
+    paths = Dict{String, Optional{String}}(String(column) => file for (column, file) in kwargs)
     Quiver.update_time_series_files!(db, table_name, paths)
     return nothing
 end

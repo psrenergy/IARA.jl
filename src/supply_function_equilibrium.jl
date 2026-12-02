@@ -794,10 +794,10 @@ across all agents, which pushes the cheapest segment of the system's curve down 
 function supply_function_equilibrium_price_shift(
     inputs::AbstractInputs,
     agent_mappings::Vector{AgentMapping},
-    vr_price_bid::Union{Array{Float64, 3}, Nothing},
-    vr_original_price_bid::Union{Array{Float64, 3}, Nothing},
-    bg_price_bid::Union{Array{Float64, 4}, Nothing},
-    bg_original_price_bid::Union{Array{Float64, 4}, Nothing},
+    vr_price_bid::Optional{Array{Float64, 3}},
+    vr_original_price_bid::Optional{Array{Float64, 3}},
+    bg_price_bid::Optional{Array{Float64, 4}},
+    bg_original_price_bid::Optional{Array{Float64, 4}},
 )
     # The gap is measured between each agent's cheapest equilibrium offer and its cheapest reference cost, so it
     # collapses to `min(P_i) - maximum(min(C_i))`: the highest cost agent sets the shift and ends up exactly at its

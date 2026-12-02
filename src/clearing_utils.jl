@@ -721,7 +721,7 @@ function deserialize_parp_inflow(
     inputs::Inputs;
     period::Int,
     scenario::Int,
-    subscenario::Union{Int, Nothing} = nothing,
+    subscenario::Optional{Int} = nothing,
 )
     temp_path = if run_mode(inputs) == RunMode.SINGLE_PERIOD_MARKET_CLEARING
         path_case(inputs)

@@ -25,18 +25,18 @@ Collection representing the bidding groups in the system.
     # index of the asset_owner to which the bidding group belongs in the collection AssetOwner
     asset_owner_index::Vector{Int} = []
     fixed_cost::Vector{Float64} = []
-    quantity_bid_file::Union{String, Nothing} = nothing
-    price_bid_file::Union{String, Nothing} = nothing
-    quantity_bid_profile_file::Union{String, Nothing} = nothing
-    price_bid_profile_file::Union{String, Nothing} = nothing
-    parent_profile_file::Union{String, Nothing} = nothing
-    complementary_grouping_profile_file::Union{String, Nothing} = nothing
-    minimum_activation_level_profile_file::Union{String, Nothing} = nothing
-    bid_price_limit_justified_independent_file::Union{String, Nothing} = nothing
-    bid_price_limit_non_justified_independent_file::Union{String, Nothing} = nothing
-    bid_price_limit_justified_profile_file::Union{String, Nothing} = nothing
-    bid_price_limit_non_justified_profile_file::Union{String, Nothing} = nothing
-    bid_justifications_file::Union{String, Nothing} = nothing
+    quantity_bid_file::Optional{String} = nothing
+    price_bid_file::Optional{String} = nothing
+    quantity_bid_profile_file::Optional{String} = nothing
+    price_bid_profile_file::Optional{String} = nothing
+    parent_profile_file::Optional{String} = nothing
+    complementary_grouping_profile_file::Optional{String} = nothing
+    minimum_activation_level_profile_file::Optional{String} = nothing
+    bid_price_limit_justified_independent_file::Optional{String} = nothing
+    bid_price_limit_non_justified_independent_file::Optional{String} = nothing
+    bid_price_limit_justified_profile_file::Optional{String} = nothing
+    bid_price_limit_non_justified_profile_file::Optional{String} = nothing
+    bid_justifications_file::Optional{String} = nothing
     # caches
     _has_generation_besides_virtual_reservoirs::Vector{Bool} = []
     _number_of_valid_bidding_segments::Vector{Int} = Int[]

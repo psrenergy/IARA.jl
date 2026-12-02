@@ -231,19 +231,19 @@ end
 # Collection getters
 # ---------------------------------------------------------------------
 
-is_asset_owner_price_taker(a::AssetOwner, i::Union{Int, Nothing}) =
+is_asset_owner_price_taker(a::AssetOwner, i::Optional{Int}) =
     if isnothing(i)
         false
     else
         a.price_type[i] == AssetOwner_PriceType.PRICE_TAKER
     end
-is_asset_owner_price_maker(a::AssetOwner, i::Union{Int, Nothing}) =
+is_asset_owner_price_maker(a::AssetOwner, i::Optional{Int}) =
     if isnothing(i)
         false
     else
         a.price_type[i] == AssetOwner_PriceType.PRICE_MAKER
     end
-is_asset_owner_supply_security_agent(a::AssetOwner, i::Union{Int, Nothing}) =
+is_asset_owner_supply_security_agent(a::AssetOwner, i::Optional{Int}) =
     if isnothing(i)
         false
     else

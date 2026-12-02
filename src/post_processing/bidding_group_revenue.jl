@@ -92,8 +92,8 @@ function get_spot_prices(spot_price_data, bus_collection, generation_labels, net
 end
 
 # Helper functions for price bounds. A `nothing` bound means unbounded on that side.
-_check_floor(price::Real, floor::Union{Real, Nothing}) = !isnothing(floor) ? max(price, floor) : price
-_check_cap(price::Real, cap::Union{Real, Nothing}) = !isnothing(cap) ? min(price, cap) : price
+_check_floor(price::Real, floor::Optional{Real}) = !isnothing(floor) ? max(price, floor) : price
+_check_cap(price::Real, cap::Optional{Real}) = !isnothing(cap) ? min(price, cap) : price
 
 function _write_revenue_without_subscenarios(
     inputs::Inputs,
@@ -167,9 +167,9 @@ function _write_revenue_with_subscenarios(
     inputs::Inputs,
     run_time_options::RunTimeOptions,
     writer_with_subscenarios::Quiver.Binary.File,
-    generation_ex_ante_reader::Union{Quiver.Binary.File, Nothing},
+    generation_ex_ante_reader::Optional{Quiver.Binary.File},
     generation_ex_post_reader::Quiver.Binary.File,
-    spot_ex_ante_reader::Union{Quiver.Binary.File, Nothing},
+    spot_ex_ante_reader::Optional{Quiver.Binary.File},
     spot_ex_post_reader::Quiver.Binary.File,
     is_profile::Bool,
 )

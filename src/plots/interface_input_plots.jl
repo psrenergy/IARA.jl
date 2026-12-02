@@ -151,7 +151,7 @@ end
 function plot_renewable_generation(
     inputs::AbstractInputs,
     plots_path::String;
-    asset_owner_index::Union{Int, Nothing} = nothing,
+    asset_owner_index::Optional{Int} = nothing,
 )
     num_periods = number_of_periods(inputs)
     num_subperiods = number_of_subperiods(inputs)

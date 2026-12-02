@@ -21,8 +21,8 @@ Collection representing the buses in the system.
     label::Vector{String} = []
     # index of the zone to which the bus belongs in the collection Zone
     zone_index::Vector{Int} = []
-    latitude::Vector{Union{Float64, Nothing}} = []
-    longitude::Vector{Union{Float64, Nothing}} = []
+    latitude::Vector{Optional{Float64}} = []
+    longitude::Vector{Optional{Float64}} = []
 end
 
 # ---------------------------------------------------------------------
@@ -65,8 +65,8 @@ Required arguments:
 
 Optional arguments:
 
-  - `latitude::Union{Float64, Nothing}`: Latitude of the bus
-  - `longitude::Union{Float64, Nothing}`: Longitude of the bus
+  - `latitude::Optional{Float64}`: Latitude of the bus
+  - `longitude::Optional{Float64}`: Longitude of the bus
   - `zone_id::Int64`: Zone of the bus
 
 Example:

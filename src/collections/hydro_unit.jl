@@ -19,19 +19,19 @@ Hydro units are high-level data structures that represent hydro electricity gene
 @collection @kwdef mutable struct HydroUnit <: AbstractCollection
     label::Vector{String} = []
     existing::Vector{HydroUnit_Existence.T} = []
-    max_generation::Vector{Union{Float64, Nothing}} = []
+    max_generation::Vector{Optional{Float64}} = []
     production_factor::Vector{Float64} = []
-    max_turbining::Vector{Union{Float64, Nothing}} = []
+    max_turbining::Vector{Optional{Float64}} = []
     min_volume::Vector{Float64} = []
     max_volume::Vector{Float64} = []
-    initial_volume::Vector{Union{Float64, Nothing}} = []
+    initial_volume::Vector{Optional{Float64}} = []
     initial_volume_type::Vector{HydroUnit_InitialVolumeDataType.T} = []
     initial_volume_variation_type::Vector{HydroUnit_InitialVolumeVariationType.T} = []
     min_outflow::Vector{Float64} = []
     om_cost::Vector{Float64} = []
     has_commitment::Vector{HydroUnit_HasCommitment.T} = []
     intra_period_operation::Vector{HydroUnit_IntraPeriodOperation.T} = []
-    min_generation::Vector{Union{Float64, Nothing}} = []
+    min_generation::Vector{Optional{Float64}} = []
     minimum_outflow_violation_cost::Vector{Float64} = []
     minimum_outflow_violation_benchmark::Vector{Float64} = []
     spillage_cost::Vector{Float64} = []
@@ -45,9 +45,9 @@ Hydro units are high-level data structures that represent hydro electricity gene
     turbine_to::Vector{Int} = []
     # index of the downstream spillage hydro Plant in the collection HydroUnit
     spill_to::Vector{Int} = []
-    inflow_ex_ante_file::Union{String, Nothing} = nothing
-    inflow_ex_post_file::Union{String, Nothing} = nothing
-    initial_volume_by_scenario_file::Union{String, Nothing} = nothing
+    inflow_ex_ante_file::Optional{String} = nothing
+    inflow_ex_post_file::Optional{String} = nothing
+    initial_volume_by_scenario_file::Optional{String} = nothing
 
     # caches
     is_associated_with_some_virtual_reservoir::Vector{Bool} = []
@@ -228,7 +228,7 @@ Required arguments:
 
 Optional arguments:
 
-  - `initial_volume::Union{Float64, Nothing}`: Initial volume of the hydro unit
+  - `initial_volume::Optional{Float64}`: Initial volume of the hydro unit
   - `initial_volume_type::Int64`: Initial volume type of the hydro unit
     + `0` [Per Unit]
     + `2` [Volume] <default>

@@ -10,10 +10,10 @@
 
 @kwdef struct RunTimeOptions
     # `nothing` means no asset-owner filter is active.
-    asset_owner_index::Union{Int, Nothing} = nothing
+    asset_owner_index::Optional{Int} = nothing
     nash_equilibrium_iteration::Int = 0
     is_nash_equilibrium_initialization::Bool = false
-    clearing_model_subproblem::Union{RunTime_ClearingSubproblem.T, Nothing} = nothing
+    clearing_model_subproblem::Optional{RunTime_ClearingSubproblem.T} = nothing
     clearing_integer_variables_in_model::Vector{Symbol} = Symbol[]
     force_all_subscenarios::Bool = false
     is_reference_curve::Bool = false

@@ -21,20 +21,20 @@ DemandUnit collection definition.
     label::Vector{String} = []
     demand_unit_type::Vector{DemandUnit_DemandType.T} = []
     existing::Vector{DemandUnit_Existence.T} = []
-    max_shift_up_flexible_demand::Vector{Union{Float64, Nothing}} = []
-    max_shift_down_flexible_demand::Vector{Union{Float64, Nothing}} = []
-    curtailment_cost_flexible_demand::Vector{Union{Float64, Nothing}} = []
-    max_curtailment_flexible_demand::Vector{Union{Float64, Nothing}} = []
+    max_shift_up_flexible_demand::Vector{Optional{Float64}} = []
+    max_shift_down_flexible_demand::Vector{Optional{Float64}} = []
+    curtailment_cost_flexible_demand::Vector{Optional{Float64}} = []
+    max_curtailment_flexible_demand::Vector{Optional{Float64}} = []
     max_demand::Vector{Float64} = []
     # index of the bus to which the demand unit belongs in the collection Bus
     bus_index::Vector{Int} = []
     # index of the bidding_group to which the demand unit belongs in the collection BiddingGroup
     bidding_group_index::Vector{Int} = []
 
-    demand_ex_ante_file::Union{String, Nothing} = nothing
-    demand_ex_post_file::Union{String, Nothing} = nothing
-    elastic_demand_price_file::Union{String, Nothing} = nothing
-    window_file::Union{String, Nothing} = nothing
+    demand_ex_ante_file::Optional{String} = nothing
+    demand_ex_post_file::Optional{String} = nothing
+    elastic_demand_price_file::Optional{String} = nothing
+    window_file::Optional{String} = nothing
     # cache
     _number_of_flexible_demand_windows::Vector{Int} = Vector{Int}(undef, 0)
     _subperiods_in_flexible_demand_window::Vector{Vector{Vector{Int}}} =

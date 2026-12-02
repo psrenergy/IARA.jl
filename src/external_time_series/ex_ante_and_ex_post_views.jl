@@ -47,8 +47,8 @@ function initialize_ex_ante_and_ex_post_time_series_view_from_external_files!(
     ts::ExAnteAndExPostTimeSeriesView,
     inputs;
     directory::AbstractString,
-    ex_ante_file::Union{AbstractString, Nothing},
-    ex_post_file::Union{AbstractString, Nothing},
+    ex_ante_file::Optional{AbstractString},
+    ex_post_file::Optional{AbstractString},
     files_to_read::Configurations_UncertaintyScenariosFiles.T,
     expected_unit::String = "",
     possible_expected_dimensions::Vector{Vector{Symbol}} = Vector{Vector{Symbol}}(),

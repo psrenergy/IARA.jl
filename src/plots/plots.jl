@@ -23,7 +23,7 @@ Plot the data for a specific plot type.
 function plot_data end
 
 """
-    merge_scenario_agent(::Type{<:PlotType}, data::Array{<:AbstractFloat, N}, agent_names::Vector{String}, scenario_names::Union{Vector{String}, Nothing}; kwargs...) where {N}
+    merge_scenario_agent(::Type{<:PlotType}, data::Array{<:AbstractFloat, N}, agent_names::Vector{String}, scenario_names::Optional{Vector{String}}; kwargs...) where {N}
 
 Reduce the dimension of the data array by merging the scenario and agent dimensions.
 """

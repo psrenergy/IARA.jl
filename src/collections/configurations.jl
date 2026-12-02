@@ -22,10 +22,10 @@ Configurations for the problem.
     number_of_periods::Int = 0
     number_of_scenarios::Int = 0
     number_of_subperiods::Int = 0
-    number_of_nodes::Union{Int, Nothing} = nothing
+    number_of_nodes::Optional{Int} = nothing
     number_of_subscenarios::Int = 0
-    train_mincost_iteration_limit::Union{Int, Nothing} = nothing
-    train_mincost_time_limit_sec::Union{Float64, Nothing} = nothing
+    train_mincost_iteration_limit::Optional{Int} = nothing
+    train_mincost_time_limit_sec::Optional{Float64} = nothing
     initial_date_time::DateTime = DateTime(1)
     time_series_step::Configurations_TimeSeriesStep.T = Configurations_TimeSeriesStep.ONE_MONTH_PER_PERIOD
     subperiod_duration_in_hours::Vector{Float64} = []
@@ -38,7 +38,7 @@ Configurations for the problem.
     cycle_discount_rate::Float64 = 0.0
     cycle_duration_in_hours::Float64 = 0.0
     max_iteration_nash_equilibrium::Int = 0
-    parp_max_lags::Union{Int, Nothing} = nothing
+    parp_max_lags::Optional{Int} = nothing
     renewable_scenarios_files::Configurations_UncertaintyScenariosFiles.T =
         Configurations_UncertaintyScenariosFiles.EX_ANTE_AND_EX_POST
     inflow_model::Configurations_InflowModel.T =
@@ -84,11 +84,11 @@ Configurations for the problem.
     network_representation_ex_post_commercial::Configurations_NetworkRepresentation.T =
         Configurations_NetworkRepresentation.NODAL
     settlement_type::Configurations_FinancialSettlementType.T = Configurations_FinancialSettlementType.EX_ANTE
-    hour_subperiod_map_file::Union{String, Nothing} = nothing
-    fcf_cuts_file::Union{String, Nothing} = nothing
-    period_season_map_file::Union{String, Nothing} = nothing
-    spot_price_floor::Union{Float64, Nothing} = nothing
-    spot_price_cap::Union{Float64, Nothing} = nothing
+    hour_subperiod_map_file::Optional{String} = nothing
+    fcf_cuts_file::Optional{String} = nothing
+    period_season_map_file::Optional{String} = nothing
+    spot_price_floor::Optional{Float64} = nothing
+    spot_price_cap::Optional{Float64} = nothing
     virtual_reservoir_correspondence_type::Configurations_VirtualReservoirCorrespondenceType.T =
         Configurations_VirtualReservoirCorrespondenceType.STANDARD_CORRESPONDENCE_CONSTRAINT
     virtual_reservoir_residual_revenue_split_type::Configurations_VirtualReservoirResidualRevenueSplitType.T =
@@ -97,7 +97,7 @@ Configurations for the problem.
     bid_price_limit_markup_justified_profile::Float64 = 0.0
     bid_price_limit_markup_non_justified_independent::Float64 = 0.0
     bid_price_limit_markup_justified_independent::Float64 = 0.0
-    bid_price_limit_low_reference::Union{Float64, Nothing} = nothing
+    bid_price_limit_low_reference::Optional{Float64} = nothing
     bid_price_limit_high_reference::Float64 = 0.0
     reference_curve_number_of_segments::Int = 0
     reference_curve_multipliers::Vector{Float64} = []

@@ -400,7 +400,7 @@ end
 
 function get_renewable_generation_to_plot(
     inputs::AbstractInputs;
-    asset_owner_index::Union{Int, Nothing} = nothing,
+    asset_owner_index::Optional{Int} = nothing,
     @nospecialize(filters::Vector{<:Function} = Function[])
 )
     if isnothing(asset_owner_index)
@@ -628,9 +628,9 @@ end
 function format_data_to_plot(
     inputs::AbstractInputs,
     file_path::String;
-    asset_owner_index::Union{Int, Nothing} = nothing,
+    asset_owner_index::Optional{Int} = nothing,
     aggregate_header_by_asset_owner::Bool = true,
-    subscenario_index::Union{Int, Nothing} = nothing,
+    subscenario_index::Optional{Int} = nothing,
 )
     data, metadata = read_timeseries_file(file_path)
     current_unit = Quiver.Binary.get_unit(metadata)
@@ -721,7 +721,7 @@ function aggregate_data_header(
     inputs::AbstractInputs,
     data::Array{T, 3},
     metadata::Quiver.Binary.Metadata;
-    asset_owner_index::Union{Int, Nothing} = nothing,
+    asset_owner_index::Optional{Int} = nothing,
     is_virtual_reservoir_file::Bool,
 ) where {T <: Real}
     num_subperiods, num_subscenarios = size(data, 2), size(data, 3)

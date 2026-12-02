@@ -20,7 +20,7 @@ Collection representing the battery unit in the system.
 @collection @kwdef mutable struct BatteryUnit <: AbstractCollection
     label::Vector{String} = []
     existing::Vector{BatteryUnit_Existence.T} = []
-    initial_storage::Vector{Union{Float64, Nothing}} = []
+    initial_storage::Vector{Optional{Float64}} = []
     min_storage::Vector{Float64} = []
     max_storage::Vector{Float64} = []
     max_capacity::Vector{Float64} = []

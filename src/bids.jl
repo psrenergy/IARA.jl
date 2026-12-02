@@ -100,7 +100,7 @@ function markup_bids_for_period_scenario(
     run_time_options::RunTimeOptions,
     period::Int,
     scenario::Int;
-    outputs::Union{Outputs, Nothing} = nothing,
+    outputs::Optional{Outputs} = nothing,
 )
     if any_elements(inputs, BiddingGroup) && has_any_simple_bids(inputs)
         bidding_group_markup_bids_for_period_scenario(
@@ -236,7 +236,7 @@ function bidding_group_markup_bids_for_period_scenario(
     run_time_options::RunTimeOptions,
     period::Int,
     scenario::Int;
-    outputs::Union{Outputs, Nothing} = nothing,
+    outputs::Optional{Outputs} = nothing,
 )
     bidding_group_indexes = index_of_elements(
         inputs,
@@ -629,7 +629,7 @@ end
         bg_index::Int, 
         hydro_unit_indexes::Vector{Int}, 
         number_of_risk_factors::Int, 
-        available_energy::Union{Vector{Float64}, Nothing}
+        available_energy::Optional{Vector{Float64}}
     )
 
 Build the quantity and price bids for hydro units associated with a bidding group.
@@ -643,7 +643,7 @@ function build_hydro_bids!(
     hydro_unit_indexes_per_bus::Vector{Vector{Int}},
     number_of_risk_factors::Int,
     segment_offset_per_bus::Vector{Int},
-    available_energy::Union{Vector{Float64}, Nothing},
+    available_energy::Optional{Vector{Float64}},
 )
     buses = index_of_elements(inputs, Bus)
 
@@ -846,7 +846,7 @@ function virtual_reservoir_markup_bids_for_period_scenario(
     run_time_options::RunTimeOptions,
     period::Int,
     scenario::Int;
-    outputs::Union{Outputs, Nothing} = nothing,
+    outputs::Optional{Outputs} = nothing,
 )
     virtual_reservoirs = index_of_elements(inputs, VirtualReservoir)
     # Initial account

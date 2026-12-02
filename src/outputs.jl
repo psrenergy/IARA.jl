@@ -373,7 +373,7 @@ function write_output_per_subperiod!(
     subscenario::Int,
     multiply_by::Float64 = 1.0,
     divide_by_subperiod_duration_in_hours::Bool = false,
-    indices_of_elements_in_output::Union{Vector{Int}, Nothing} = nothing,
+    indices_of_elements_in_output::Optional{Vector{Int}} = nothing,
 ) where {T}
 
     # Quiver file dimensions are always 1:N, so we need to set the period to 1
@@ -440,7 +440,7 @@ function write_output_without_scenario!(
     vector_of_results::Vector{T};
     period::Int,
     multiply_by::Float64 = 1.0,
-    indices_of_elements_in_output::Union{Vector{Int}, Nothing} = nothing,
+    indices_of_elements_in_output::Optional{Vector{Int}} = nothing,
 ) where {T}
 
     # Quiver file dimensions are always 1:N, so we need to set the period to 1
@@ -492,7 +492,7 @@ function write_output_without_subperiod!(
     scenario::Int,
     subscenario::Int,
     multiply_by::Float64 = 1.0,
-    indices_of_elements_in_output::Union{Vector{Int}, Nothing} = nothing,
+    indices_of_elements_in_output::Optional{Vector{Int}} = nothing,
 ) where {T}
 
     # Quiver file dimensions are always 1:N, so we need to set the period to 1
@@ -554,7 +554,7 @@ function write_reference_curve_output!(
     reference_curve_segment::Int,
     scenario::Int,
     multiply_by::Float64 = 1.0,
-    indices_of_elements_in_output::Union{Vector{Int}, Nothing} = nothing,
+    indices_of_elements_in_output::Optional{Vector{Int}} = nothing,
 ) where {T}
 
     # Quiver file dimensions are always 1:N, so we need to set the period to 1

@@ -40,6 +40,7 @@ using Printf
 const Log = LoggingPolyglot
 const POI = ParametricOptInterface
 const DEFAULT_TOLERANCE = 1e-6
+const Optional = Quiver.Optional
 
 function initialize(args)
     # Initialize dlls and other possible defaults

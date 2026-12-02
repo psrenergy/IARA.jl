@@ -16,7 +16,7 @@ store the mapping between hours and subperiods in the external time series data.
 It only stores the mapping for one period at a time
 """
 @kwdef mutable struct HourSubperiodMapping <: ViewFromExternalFile
-    reader::Union{Quiver.Binary.File, Nothing} = nothing
+    reader::Optional{Quiver.Binary.File} = nothing
     # Hours
     hour_subperiod_map::Vector{Int} = []
     # Subperiods

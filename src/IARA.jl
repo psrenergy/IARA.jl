@@ -23,7 +23,6 @@ using ParametricOptInterface
 using PeriodicAutoregressive
 using PlotlyLight
 using PSRBridge
-using PSRClassesInterface
 using Quiver
 using Serialization
 using SDDP
@@ -39,11 +38,9 @@ using Statistics
 using Printf
 
 const Log = LoggingPolyglot
-const PSRI = PSRClassesInterface
-const PSRDatabaseSQLite = PSRI.PSRDatabaseSQLite
-const DatabaseSQLite = PSRI.PSRDatabaseSQLite.DatabaseSQLite
 const POI = ParametricOptInterface
 const DEFAULT_TOLERANCE = 1e-6
+const Optional = Quiver.Optional
 
 function initialize(args)
     # Initialize dlls and other possible defaults

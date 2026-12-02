@@ -199,7 +199,7 @@ IARA.custom_plot(plot_1, plot_2; title = "Custom Plot")
 function custom_plot(
     plot_a::Plot,
     plot_b::Plot;
-    title::Union{String, Nothing} = nothing,
+    title::Optional{String} = nothing,
     identifier_a::String = "_(1)",
     identifier_b::String = "_(2)",
 )

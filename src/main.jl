@@ -632,7 +632,7 @@ function run_clearing_simulation(
     inputs::Inputs,
     run_time_options::RunTimeOptions,
     period::Int;
-    outputs::Union{Outputs, Nothing} = nothing,
+    outputs::Optional{Outputs} = nothing,
 )
     if skip_clearing_subproblem(inputs, run_time_options)
         return nothing

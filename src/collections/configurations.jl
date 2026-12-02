@@ -364,13 +364,18 @@ function initialize!(configurations::Configurations, inputs::AbstractInputs)
         Quiver.read_scalar_floats(inputs.db, "Configuration", "supply_function_equilibrium_max_cost_multiplier")[1]
     configurations.supply_function_equilibrium_force_origin_on_output =
         convert_to_enum(
-            Quiver.read_scalar_integers(inputs.db, "Configuration", "supply_function_equilibrium_force_origin_on_output")[1],
+            Quiver.read_scalar_integers(
+                inputs.db,
+                "Configuration",
+                "supply_function_equilibrium_force_origin_on_output",
+            )[1],
             Configurations_SupplyFunctionEquilibriumForcedShift.T,
         )
     configurations.supply_function_equilibrium_max_curve_points =
         Quiver.read_scalar_integers(inputs.db, "Configuration", "supply_function_equilibrium_max_curve_points")[1]
     configurations.market_clearing_read_cuts_once_in_cyclic_graph =
-        Quiver.read_scalar_integers(inputs.db, "Configuration", "market_clearing_read_cuts_once_in_cyclic_graph")[1] |> Bool
+        Quiver.read_scalar_integers(inputs.db, "Configuration", "market_clearing_read_cuts_once_in_cyclic_graph")[1] |>
+        Bool
     configurations.market_clearing_clear_solver_data =
         Quiver.read_scalar_integers(inputs.db, "Configuration", "market_clearing_clear_solver_data")[1] |> Bool
     configurations.cvar_alpha = Quiver.read_scalar_floats(inputs.db, "Configuration", "cvar_alpha")[1]

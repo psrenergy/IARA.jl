@@ -787,6 +787,11 @@ function scale_cuts(input_file::String, output_file::String, factor::Float64)
         end
     end
 
+    # SDDP.read_cuts_from_file reads with JSON.parsefile, which memory-maps the file and keeps the mapping until the
+    # garbage collector finalizes it. On Windows a mapped file cannot be truncated, so rewriting a scaled cuts file
+    # that an earlier clearing in the same session read fails with "Invalid argument". Collecting first releases it.
+    GC.gc()
+
     # Write the scaled data to the output file
     open(output_file, "w") do f
         return SDDP.JSON.print(f, scaled_data)

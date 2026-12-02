@@ -81,7 +81,7 @@ const AVAILABLE_RUN_MODES_MESSAGE = """
     - single-period-hydro-supply-reference-curve
     """
 
-function parse_run_mode(run_mode::Union{String, Nothing})
+function parse_run_mode(run_mode::Optional{String})
     if run_mode == "train-min-cost"
         return RunMode.TRAIN_MIN_COST
     elseif run_mode == "market-clearing"

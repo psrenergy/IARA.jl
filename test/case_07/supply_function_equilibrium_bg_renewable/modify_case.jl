@@ -27,7 +27,7 @@ IARA.add_thermal_unit!(
     db;
     label = "mixed_thermal",
     parameters = DataFrame(;
-        date_time = [DateTime(0)],
+        date_time = [DateTime(1)],
         existing = [1],
         max_generation = [0.04],
         om_cost = [50.0],
@@ -39,7 +39,7 @@ IARA.add_renewable_unit!(
     db;
     label = "mixed_renewable",
     parameters = DataFrame(;
-        date_time = [DateTime(0)],
+        date_time = [DateTime(1)],
         existing = [1],
         max_generation = [0.08],
         om_cost = [1.0],

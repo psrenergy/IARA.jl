@@ -20,7 +20,7 @@ Dimensions cached in bid time series files are static:
 - 4 - Subperiod
 """
 @kwdef mutable struct BidsView{T} <: ViewFromExternalFile
-    reader::Union{Quiver.Binary.File, Nothing} = nothing
+    reader::Optional{Quiver.Binary.File} = nothing
     data::Array{T, 4} = Array{T, 4}(undef, 0, 0, 0, 0)
     label_indices::Vector{Int} = Int[]
 end

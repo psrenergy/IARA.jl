@@ -858,7 +858,7 @@ function plot_agent_output(
     round_data::Bool = false,
     ex_ante_plot::Bool = false,
     fixed_component::Vector{Float64} = Float64[],
-    subscenario_index::Union{Int, Nothing} = nothing,
+    subscenario_index::Optional{Int} = nothing,
 )
     if isempty(bg_file_path) && isempty(vr_file_path)
         error("At least one of bg_file_path or vr_file_path must be provided")
@@ -1083,7 +1083,7 @@ function plot_operator_output(
     vr_file_path::String = "",
     round_data::Bool = false,
     ex_ante_plot::Bool = false,
-    subscenario_index::Union{Int, Nothing} = nothing,
+    subscenario_index::Optional{Int} = nothing,
 )
     if isempty(bg_file_path) && isempty(vr_file_path)
         error("At least one of bg_file_path or vr_file_path must be provided")

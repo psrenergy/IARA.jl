@@ -19,7 +19,7 @@ Dimensions cached in virtual reservoir bid time series files are static:
 - 3 - Bid segment
 """
 @kwdef mutable struct VirtualReservoirBidsView{T} <: ViewFromExternalFile
-    reader::Union{Quiver.Binary.File, Nothing} = nothing
+    reader::Optional{Quiver.Binary.File} = nothing
     data::Array{T, 3} = Array{T, 3}(undef, 0, 0, 0)
     label_indices::Vector{Int} = Int[]
 end

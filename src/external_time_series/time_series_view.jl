@@ -14,7 +14,7 @@
 Collection representing the time series data read from external files in chunks.
 """
 @kwdef mutable struct TimeSeriesView{T, N} <: ViewFromExternalFile
-    reader::Union{Quiver.Binary.File, Nothing} = nothing
+    reader::Optional{Quiver.Binary.File} = nothing
     # Data that is mapped from the exact dimensions of the file, eg period, scenario, hour
     exact_dimensions_data::Array{T, N} = Array{T, N}(undef, zeros(Int, N)...)
     # Data that will be used in the model and could be aggregated at some point

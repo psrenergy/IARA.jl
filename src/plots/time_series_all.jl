@@ -19,7 +19,7 @@ function merge_scenario_agent(
     ::Type{PlotTimeSeriesAll},
     data::Array{<:AbstractFloat, 3},
     agent_names::Vector{String},
-    scenario_names::Union{Vector{String}, Nothing} = nothing;
+    scenario_names::Optional{Vector{String}} = nothing;
     kwargs...,
 )
     num_periods = size(data, 3)

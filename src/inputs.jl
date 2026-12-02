@@ -40,7 +40,7 @@ end
 Struct of all input data.
 """
 @kwdef mutable struct Inputs <: AbstractInputs
-    db::DatabaseSQLite
+    db::Quiver.Database
     args::Args
     time_series::TimeSeriesViewsFromExternalFiles = TimeSeriesViewsFromExternalFiles()
     collections::Collections = Collections()
@@ -52,7 +52,7 @@ end
         kwargs...
     )
 
-`create_study!` creates a new study and returns a `PSRClassesInterface.PSRDatabaseSQLite.DatabaseSQLite` object.
+`create_study!` creates a new study and returns a `Quiver.Database` object.
 
 Required arguments:
 
@@ -164,13 +164,13 @@ function create_study!(case_path::String; kwargs...)
     sql_typed_kwargs = build_sql_typed_kwargs(kwargs)
     sql_typed_kwargs[:label] = "Configuration"
 
-    db = PSRI.create_study(
-        PSRI.PSRDatabaseSQLiteInterface(),
-        joinpath(case_path, "study.iara");
-        force = true,
-        path_migrations_directory = migrations_directory(),
-        sql_typed_kwargs...,
-    )
+    db_path = joinpath(case_path, "study.iara")
+    if isfile(db_path)
+        rm(db_path)
+    end
+
+    db = Quiver.from_migrations(db_path, migrations_directory())
+    Quiver.create_element!(db, "Configuration"; sql_typed_kwargs...)
 
     return db
 end
@@ -185,31 +185,21 @@ Required arguments:
   - `read_only::Bool`: Whether the database should be opened in read-only mode. Default is `true`.
 """
 function load_study(case_path::String; read_only::Bool = true)
+    db_path = joinpath(case_path, "study.iara")
     if read_only
-        return PSRI.load_study(
-            PSRI.PSRDatabaseSQLiteInterface(),
-            joinpath(case_path, "study.iara");
-            read_only,
-        )
-    else
-        # If the database is not read-only, we need to provide the migrations directory
-        # and possibly apply the migrations so that users can run with this version of IARA.
-        path_migrations = migrations_directory()
-        return PSRI.load_study(
-            PSRI.PSRDatabaseSQLiteInterface(),
-            joinpath(case_path, "study.iara"),
-            path_migrations,
-        )
+        return Quiver.open(db_path; read_only = true)
     end
+    # A writable load also applies pending migrations, so users can run older cases with this version of IARA.
+    return Quiver.from_migrations(db_path, migrations_directory())
 end
 
 """
-    close_study!(db::DatabaseSQLite)
+    close_study!(db::Quiver.Database)
 
 Closes the database.
 """
-function close_study!(db::DatabaseSQLite)
-    PSRI.PSRDatabaseSQLite.close!(db)
+function close_study!(db::Quiver.Database)
+    Quiver.close!(db)
     return nothing
 end
 
@@ -224,7 +214,6 @@ function load_inputs(args::Args)
     # Initialize or allocate all fields from collections
 
     try
-        PSRBridge.initialize!(inputs)
         initialize!(inputs)
     catch e
         clean_up(inputs)
@@ -438,11 +427,11 @@ end
 # ---------------------------------------------------------------------
 
 """
-    path_case(db::DatabaseSQLite)
+    path_case(db::Quiver.Database)
 
 Return the path to the case.
 """
-path_case(db::DatabaseSQLite) = dirname(PSRDatabaseSQLite.database_path(db))
+path_case(db::Quiver.Database) = dirname(Quiver.path(db))
 
 """
     buses_represented_for_strategic_bidding(inputs::Inputs)
@@ -463,7 +452,7 @@ end
 
 Return the inflow time series for the given subscenario.
 """
-function time_series_inflow(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_inflow(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if is_ex_post_problem(run_time_options)
         if read_ex_post_inflow_file(inputs)
             if isnothing(subscenario)
@@ -490,7 +479,7 @@ end
 
 Return the demand time series for the given subscenario.
 """
-function time_series_demand(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_demand(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if is_ex_post_problem(run_time_options)
         if read_ex_post_demand_file(inputs)
             if isnothing(subscenario)
@@ -515,7 +504,7 @@ end
 
 Return the renewable generation time series for the given subscenario.
 """
-function time_series_renewable_generation(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_renewable_generation(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if is_ex_post_problem(run_time_options)
         if read_ex_post_renewable_file(inputs)
             if isnothing(subscenario)
@@ -800,11 +789,11 @@ Return the hydro opportunity cost time series.
 time_series_hydro_opportunity_cost(inputs) = inputs.time_series.hydro_opportunity_cost
 
 """
-    time_series_inflow_noise(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+    time_series_inflow_noise(inputs, run_time_options; subscenario::Optional{Int} = nothing)
 
 Return the inflow noise time series.
 """
-function time_series_inflow_noise(inputs, run_time_options; subscenario::Union{Int, Nothing} = nothing)
+function time_series_inflow_noise(inputs, run_time_options; subscenario::Optional{Int} = nothing)
     if read_inflow_from_file(inputs)
         error("Inflow noise is not available when 'read_inflow_from_file' is set to true.")
     end

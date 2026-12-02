@@ -404,7 +404,7 @@ end
     array_to_binary_file(filename::String, data::Array{T, N};
         dimensions::Vector{String}, labels::Vector{String}, dimension_size::Vector{Int},
         time_dimension::String = "", initial_date::Union{String, DateTime} = "", unit::String = "",
-        frequency::String = "", digits::Union{Int, Nothing} = nothing) where {T, N}
+        frequency::String = "", digits::Optional{Int} = nothing) where {T, N}
 
 Write a whole in-memory array to a new binary file in one call.
 """
@@ -418,7 +418,7 @@ function array_to_binary_file(
     initial_date::Union{String, DateTime} = "",
     unit::String = "",
     frequency::String = "",
-    digits::Union{Int, Nothing} = nothing,
+    digits::Optional{Int} = nothing,
 ) where {T, N}
     if !isempty(frequency) && isempty(time_dimension)
         error("frequency was given but time_dimension was not")

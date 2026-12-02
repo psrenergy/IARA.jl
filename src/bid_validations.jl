@@ -201,7 +201,7 @@ function bidding_group_bid_price_limits_for_period(
     inputs::Inputs,
     run_time_options::RunTimeOptions,
     period::Int;
-    outputs::Union{Outputs, Nothing} = nothing,
+    outputs::Optional{Outputs} = nothing,
 )
     bidding_groups = index_of_elements(inputs, BiddingGroup; filters = [has_generation_besides_virtual_reservoirs])
     number_of_bidding_groups = length(bidding_groups)

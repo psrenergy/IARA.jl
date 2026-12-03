@@ -1,4 +1,4 @@
-PRAGMA user_version = 43;
+PRAGMA user_version = 44;
 PRAGMA foreign_keys = ON;
 
 ALTER TABLE Configuration ADD COLUMN supply_function_equilibrium_max_curve_points INTEGER NOT NULL DEFAULT 0;

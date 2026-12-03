@@ -1,4 +1,4 @@
-PRAGMA user_version = 42;
+PRAGMA user_version = 43;
 PRAGMA foreign_keys = ON;
 
 ALTER TABLE Configuration DROP COLUMN supply_function_equilibrium_max_curve_points;

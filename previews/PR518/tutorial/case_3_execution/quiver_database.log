@@ -1,0 +1,10 @@
+[2026-12-02 22:00:47.887] [quiver_database_9] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_3_execution/study.iara
+[2026-12-02 22:00:47.887] [quiver_database_9] [debug] Database opened successfully, foreign keys enabled
+[2026-12-02 22:00:47.887] [quiver_database_9] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_3_execution/study.iara
+[2026-12-02 22:00:47.887] [quiver_database_9] [debug] Database is up to date at version 43
+[2026-12-02 22:00:47.946] [quiver_database_9] [debug] Updating element 1 in collection: Configuration
+[2026-12-02 22:00:47.946] [quiver_database_9] [debug] Transaction started
+[2026-12-02 22:00:47.948] [quiver_database_9] [debug] Transaction committed
+[2026-12-02 22:00:47.948] [quiver_database_9] [info] Updated element 1 in Configuration
+[2026-12-02 22:00:47.948] [quiver_database_9] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_3_execution/study.iara
+[2026-12-02 22:00:47.948] [quiver_database_9] [info] Database closed

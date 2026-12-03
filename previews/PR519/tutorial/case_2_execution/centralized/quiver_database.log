@@ -1,0 +1,47 @@
+[2026-12-02 14:36:54.268] [quiver_database_4] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_2/study.iara
+[2026-12-02 14:36:54.268] [quiver_database_4] [debug] Database opened successfully, foreign keys enabled
+[2026-12-02 14:36:54.268] [quiver_database_4] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_2/study.iara
+[2026-12-02 14:36:54.268] [quiver_database_4] [debug] Database is up to date at version 42
+[2026-12-02 14:36:54.326] [quiver_database_4] [debug] Updating element 1 in collection: Configuration
+[2026-12-02 14:36:54.326] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.328] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.328] [quiver_database_4] [info] Updated element 1 in Configuration
+[2026-12-02 14:36:54.329] [quiver_database_4] [debug] Creating element in collection: AssetOwner
+[2026-12-02 14:36:54.329] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.330] [quiver_database_4] [debug] Inserted element with id: 3
+[2026-12-02 14:36:54.330] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.330] [quiver_database_4] [info] Created element 3 in AssetOwner
+[2026-12-02 14:36:54.331] [quiver_database_4] [debug] Creating element in collection: BiddingGroup
+[2026-12-02 14:36:54.331] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.332] [quiver_database_4] [debug] Inserted element with id: 3
+[2026-12-02 14:36:54.332] [quiver_database_4] [debug] Inserted 1 set rows into BiddingGroup_set_markup
+[2026-12-02 14:36:54.332] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.332] [quiver_database_4] [info] Created element 3 in BiddingGroup
+[2026-12-02 14:36:54.403] [quiver_database_4] [debug] Creating element in collection: GaugingStation
+[2026-12-02 14:36:54.403] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.403] [quiver_database_4] [debug] Inserted element with id: 1
+[2026-12-02 14:36:54.404] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.404] [quiver_database_4] [info] Created element 1 in GaugingStation
+[2026-12-02 14:36:54.574] [quiver_database_4] [debug] Creating element in collection: HydroUnit
+[2026-12-02 14:36:54.574] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.574] [quiver_database_4] [debug] Inserted element with id: 1
+[2026-12-02 14:36:54.575] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.575] [quiver_database_4] [info] Created element 1 in HydroUnit
+[2026-12-02 14:36:54.788] [quiver_database_4] [debug] Updating time series HydroUnit.parameters for id 1 with 1 rows
+[2026-12-02 14:36:54.788] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.789] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.789] [quiver_database_4] [info] Updated time series HydroUnit.parameters for id 1 with 1 rows
+[2026-12-02 14:36:54.804] [quiver_database_4] [debug] Updating time series files for collection: DemandUnit
+[2026-12-02 14:36:54.804] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.804] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.804] [quiver_database_4] [info] Updated time series files for collection: DemandUnit
+[2026-12-02 14:36:54.804] [quiver_database_4] [debug] Updating time series files for collection: RenewableUnit
+[2026-12-02 14:36:54.804] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.804] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.804] [quiver_database_4] [info] Updated time series files for collection: RenewableUnit
+[2026-12-02 14:36:54.832] [quiver_database_4] [debug] Updating time series files for collection: HydroUnit
+[2026-12-02 14:36:54.832] [quiver_database_4] [debug] Transaction started
+[2026-12-02 14:36:54.833] [quiver_database_4] [debug] Transaction committed
+[2026-12-02 14:36:54.833] [quiver_database_4] [info] Updated time series files for collection: HydroUnit
+[2026-12-02 14:36:54.834] [quiver_database_4] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_2/study.iara
+[2026-12-02 14:36:54.834] [quiver_database_4] [info] Database closed

@@ -1,0 +1,10 @@
+[2026-12-02 14:36:58.827] [quiver_database_6] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_2_execution/market_clearing/study.iara
+[2026-12-02 14:36:58.827] [quiver_database_6] [debug] Database opened successfully, foreign keys enabled
+[2026-12-02 14:36:58.827] [quiver_database_6] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_2_execution/market_clearing/study.iara
+[2026-12-02 14:36:58.827] [quiver_database_6] [debug] Database is up to date at version 42
+[2026-12-02 14:36:58.831] [quiver_database_6] [debug] Updating element 1 in collection: Configuration
+[2026-12-02 14:36:58.832] [quiver_database_6] [debug] Transaction started
+[2026-12-02 14:36:58.833] [quiver_database_6] [debug] Transaction committed
+[2026-12-02 14:36:58.833] [quiver_database_6] [info] Updated element 1 in Configuration
+[2026-12-02 14:36:58.834] [quiver_database_6] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_2_execution/market_clearing/study.iara
+[2026-12-02 14:36:58.834] [quiver_database_6] [info] Database closed

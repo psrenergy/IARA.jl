@@ -1,0 +1,10 @@
+[2026-12-02 22:00:49.819] [quiver_database_11] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_4/study.iara
+[2026-12-02 22:00:49.819] [quiver_database_11] [debug] Database opened successfully, foreign keys enabled
+[2026-12-02 22:00:49.819] [quiver_database_11] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_4/study.iara
+[2026-12-02 22:00:49.819] [quiver_database_11] [debug] Database is up to date at version 43
+[2026-12-02 22:00:50.027] [quiver_database_11] [debug] Updating time series files for collection: BiddingGroup
+[2026-12-02 22:00:50.029] [quiver_database_11] [debug] Transaction started
+[2026-12-02 22:00:50.030] [quiver_database_11] [debug] Transaction committed
+[2026-12-02 22:00:50.030] [quiver_database_11] [info] Updated time series files for collection: BiddingGroup
+[2026-12-02 22:00:50.032] [quiver_database_11] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_4/study.iara
+[2026-12-02 22:00:50.032] [quiver_database_11] [info] Database closed

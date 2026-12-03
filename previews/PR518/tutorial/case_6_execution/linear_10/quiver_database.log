@@ -1,18 +1,18 @@
-[2026-12-02 22:01:08.659] [quiver_database_20] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_6_execution/linear_10/study.iara
-[2026-12-02 22:01:08.659] [quiver_database_20] [debug] Database opened successfully, foreign keys enabled
-[2026-12-02 22:01:08.659] [quiver_database_20] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_6_execution/linear_10/study.iara
-[2026-12-02 22:01:08.659] [quiver_database_20] [debug] Database is up to date at version 43
-[2026-12-02 22:01:08.704] [quiver_database_20] [debug] Updating element 1 in collection: Configuration
-[2026-12-02 22:01:08.704] [quiver_database_20] [debug] Transaction started
-[2026-12-02 22:01:08.706] [quiver_database_20] [debug] Transaction committed
-[2026-12-02 22:01:08.706] [quiver_database_20] [info] Updated element 1 in Configuration
-[2026-12-02 22:01:08.708] [quiver_database_20] [debug] Updating time series files for collection: DemandUnit
-[2026-12-02 22:01:08.708] [quiver_database_20] [debug] Transaction started
-[2026-12-02 22:01:08.709] [quiver_database_20] [debug] Transaction committed
-[2026-12-02 22:01:08.709] [quiver_database_20] [info] Updated time series files for collection: DemandUnit
-[2026-12-02 22:01:08.710] [quiver_database_20] [debug] Updating time series files for collection: HydroUnit
-[2026-12-02 22:01:08.710] [quiver_database_20] [debug] Transaction started
-[2026-12-02 22:01:08.711] [quiver_database_20] [debug] Transaction committed
-[2026-12-02 22:01:08.711] [quiver_database_20] [info] Updated time series files for collection: HydroUnit
-[2026-12-02 22:01:08.711] [quiver_database_20] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_6_execution/linear_10/study.iara
-[2026-12-02 22:01:08.711] [quiver_database_20] [info] Database closed
+[2026-12-03 20:20:21.413] [quiver_database_20] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_6_execution/linear_10/study.iara
+[2026-12-03 20:20:21.414] [quiver_database_20] [debug] Database opened successfully, foreign keys enabled
+[2026-12-03 20:20:21.414] [quiver_database_20] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_6_execution/linear_10/study.iara
+[2026-12-03 20:20:21.414] [quiver_database_20] [debug] Database is up to date at version 44
+[2026-12-03 20:20:21.449] [quiver_database_20] [debug] Updating element 1 in collection: Configuration
+[2026-12-03 20:20:21.449] [quiver_database_20] [debug] Transaction started
+[2026-12-03 20:20:21.450] [quiver_database_20] [debug] Transaction committed
+[2026-12-03 20:20:21.450] [quiver_database_20] [info] Updated element 1 in Configuration
+[2026-12-03 20:20:21.452] [quiver_database_20] [debug] Updating time series files for collection: DemandUnit
+[2026-12-03 20:20:21.452] [quiver_database_20] [debug] Transaction started
+[2026-12-03 20:20:21.452] [quiver_database_20] [debug] Transaction committed
+[2026-12-03 20:20:21.452] [quiver_database_20] [info] Updated time series files for collection: DemandUnit
+[2026-12-03 20:20:21.453] [quiver_database_20] [debug] Updating time series files for collection: HydroUnit
+[2026-12-03 20:20:21.453] [quiver_database_20] [debug] Transaction started
+[2026-12-03 20:20:21.453] [quiver_database_20] [debug] Transaction committed
+[2026-12-03 20:20:21.453] [quiver_database_20] [info] Updated time series files for collection: HydroUnit
+[2026-12-03 20:20:21.453] [quiver_database_20] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/case_6_execution/linear_10/study.iara
+[2026-12-03 20:20:21.453] [quiver_database_20] [info] Database closed

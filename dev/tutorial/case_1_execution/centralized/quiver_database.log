@@ -1,359 +1,364 @@
-[2026-12-02 17:06:11.702] [quiver_database_0] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_1/study.iara
-[2026-12-02 17:06:11.702] [quiver_database_0] [debug] Database opened successfully, foreign keys enabled
-[2026-12-02 17:06:11.702] [quiver_database_0] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_1/study.iara
-[2026-12-02 17:06:11.702] [quiver_database_0] [info] Applying 42 pending migration(s) from version 0 to 42
-[2026-12-02 17:06:11.702] [quiver_database_0] [info] Applying migration 1
-[2026-12-02 17:06:11.702] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.704] [quiver_database_0] [debug] Set database version to 1
-[2026-12-02 17:06:11.706] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.706] [quiver_database_0] [info] Migration 1 applied successfully
-[2026-12-02 17:06:11.706] [quiver_database_0] [info] Applying migration 2
-[2026-12-02 17:06:11.706] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.774] [quiver_database_0] [debug] Set database version to 2
-[2026-12-02 17:06:11.777] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.777] [quiver_database_0] [info] Migration 2 applied successfully
-[2026-12-02 17:06:11.777] [quiver_database_0] [info] Applying migration 3
-[2026-12-02 17:06:11.777] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.814] [quiver_database_0] [debug] Set database version to 3
-[2026-12-02 17:06:11.815] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.815] [quiver_database_0] [info] Migration 3 applied successfully
-[2026-12-02 17:06:11.815] [quiver_database_0] [info] Applying migration 4
-[2026-12-02 17:06:11.815] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.829] [quiver_database_0] [debug] Set database version to 4
-[2026-12-02 17:06:11.830] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.830] [quiver_database_0] [info] Migration 4 applied successfully
-[2026-12-02 17:06:11.830] [quiver_database_0] [info] Applying migration 5
-[2026-12-02 17:06:11.830] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.830] [quiver_database_0] [debug] Set database version to 5
-[2026-12-02 17:06:11.831] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.831] [quiver_database_0] [info] Migration 5 applied successfully
-[2026-12-02 17:06:11.831] [quiver_database_0] [info] Applying migration 6
-[2026-12-02 17:06:11.831] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.833] [quiver_database_0] [debug] Set database version to 6
-[2026-12-02 17:06:11.834] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.834] [quiver_database_0] [info] Migration 6 applied successfully
-[2026-12-02 17:06:11.834] [quiver_database_0] [info] Applying migration 7
-[2026-12-02 17:06:11.834] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.837] [quiver_database_0] [debug] Set database version to 7
-[2026-12-02 17:06:11.838] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.838] [quiver_database_0] [info] Migration 7 applied successfully
-[2026-12-02 17:06:11.838] [quiver_database_0] [info] Applying migration 8
-[2026-12-02 17:06:11.838] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.839] [quiver_database_0] [debug] Set database version to 8
-[2026-12-02 17:06:11.840] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.840] [quiver_database_0] [info] Migration 8 applied successfully
-[2026-12-02 17:06:11.840] [quiver_database_0] [info] Applying migration 9
-[2026-12-02 17:06:11.840] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.842] [quiver_database_0] [debug] Set database version to 9
-[2026-12-02 17:06:11.843] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.843] [quiver_database_0] [info] Migration 9 applied successfully
-[2026-12-02 17:06:11.843] [quiver_database_0] [info] Applying migration 10
-[2026-12-02 17:06:11.843] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.843] [quiver_database_0] [debug] Set database version to 10
-[2026-12-02 17:06:11.844] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.844] [quiver_database_0] [info] Migration 10 applied successfully
-[2026-12-02 17:06:11.844] [quiver_database_0] [info] Applying migration 11
-[2026-12-02 17:06:11.844] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.844] [quiver_database_0] [debug] Set database version to 11
-[2026-12-02 17:06:11.845] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.845] [quiver_database_0] [info] Migration 11 applied successfully
-[2026-12-02 17:06:11.845] [quiver_database_0] [info] Applying migration 12
-[2026-12-02 17:06:11.845] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.849] [quiver_database_0] [debug] Set database version to 12
-[2026-12-02 17:06:11.850] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.850] [quiver_database_0] [info] Migration 12 applied successfully
-[2026-12-02 17:06:11.850] [quiver_database_0] [info] Applying migration 13
-[2026-12-02 17:06:11.850] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.851] [quiver_database_0] [debug] Set database version to 13
-[2026-12-02 17:06:11.851] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.851] [quiver_database_0] [info] Migration 13 applied successfully
-[2026-12-02 17:06:11.851] [quiver_database_0] [info] Applying migration 14
-[2026-12-02 17:06:11.851] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.852] [quiver_database_0] [debug] Set database version to 14
-[2026-12-02 17:06:11.854] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.854] [quiver_database_0] [info] Migration 14 applied successfully
-[2026-12-02 17:06:11.854] [quiver_database_0] [info] Applying migration 15
-[2026-12-02 17:06:11.854] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.856] [quiver_database_0] [debug] Set database version to 15
-[2026-12-02 17:06:11.857] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.857] [quiver_database_0] [info] Migration 15 applied successfully
-[2026-12-02 17:06:11.857] [quiver_database_0] [info] Applying migration 16
-[2026-12-02 17:06:11.857] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.857] [quiver_database_0] [debug] Set database version to 16
-[2026-12-02 17:06:11.858] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.858] [quiver_database_0] [info] Migration 16 applied successfully
-[2026-12-02 17:06:11.858] [quiver_database_0] [info] Applying migration 17
-[2026-12-02 17:06:11.858] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.858] [quiver_database_0] [debug] Set database version to 17
-[2026-12-02 17:06:11.859] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.859] [quiver_database_0] [info] Migration 17 applied successfully
-[2026-12-02 17:06:11.859] [quiver_database_0] [info] Applying migration 18
-[2026-12-02 17:06:11.859] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.868] [quiver_database_0] [debug] Set database version to 18
-[2026-12-02 17:06:11.869] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.869] [quiver_database_0] [info] Migration 18 applied successfully
-[2026-12-02 17:06:11.869] [quiver_database_0] [info] Applying migration 19
-[2026-12-02 17:06:11.869] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.874] [quiver_database_0] [debug] Set database version to 19
-[2026-12-02 17:06:11.874] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.874] [quiver_database_0] [info] Migration 19 applied successfully
-[2026-12-02 17:06:11.874] [quiver_database_0] [info] Applying migration 20
-[2026-12-02 17:06:11.874] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.881] [quiver_database_0] [debug] Set database version to 20
-[2026-12-02 17:06:11.881] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.881] [quiver_database_0] [info] Migration 20 applied successfully
-[2026-12-02 17:06:11.881] [quiver_database_0] [info] Applying migration 21
-[2026-12-02 17:06:11.881] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.884] [quiver_database_0] [debug] Set database version to 21
-[2026-12-02 17:06:11.889] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.889] [quiver_database_0] [info] Migration 21 applied successfully
-[2026-12-02 17:06:11.889] [quiver_database_0] [info] Applying migration 22
-[2026-12-02 17:06:11.889] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.891] [quiver_database_0] [debug] Set database version to 22
-[2026-12-02 17:06:11.892] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.892] [quiver_database_0] [info] Migration 22 applied successfully
-[2026-12-02 17:06:11.892] [quiver_database_0] [info] Applying migration 23
-[2026-12-02 17:06:11.892] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.892] [quiver_database_0] [debug] Set database version to 23
-[2026-12-02 17:06:11.893] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.893] [quiver_database_0] [info] Migration 23 applied successfully
-[2026-12-02 17:06:11.893] [quiver_database_0] [info] Applying migration 24
-[2026-12-02 17:06:11.893] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.907] [quiver_database_0] [debug] Set database version to 24
-[2026-12-02 17:06:11.908] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.908] [quiver_database_0] [info] Migration 24 applied successfully
-[2026-12-02 17:06:11.908] [quiver_database_0] [info] Applying migration 25
-[2026-12-02 17:06:11.908] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.911] [quiver_database_0] [debug] Set database version to 25
-[2026-12-02 17:06:11.912] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.912] [quiver_database_0] [info] Migration 25 applied successfully
-[2026-12-02 17:06:11.912] [quiver_database_0] [info] Applying migration 26
-[2026-12-02 17:06:11.912] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.913] [quiver_database_0] [debug] Set database version to 26
-[2026-12-02 17:06:11.913] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.913] [quiver_database_0] [info] Migration 26 applied successfully
-[2026-12-02 17:06:11.913] [quiver_database_0] [info] Applying migration 27
-[2026-12-02 17:06:11.913] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.915] [quiver_database_0] [debug] Set database version to 27
-[2026-12-02 17:06:11.915] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.915] [quiver_database_0] [info] Migration 27 applied successfully
-[2026-12-02 17:06:11.915] [quiver_database_0] [info] Applying migration 28
-[2026-12-02 17:06:11.915] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.916] [quiver_database_0] [debug] Set database version to 28
-[2026-12-02 17:06:11.917] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.917] [quiver_database_0] [info] Migration 28 applied successfully
-[2026-12-02 17:06:11.917] [quiver_database_0] [info] Applying migration 29
-[2026-12-02 17:06:11.917] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.919] [quiver_database_0] [debug] Set database version to 29
-[2026-12-02 17:06:11.919] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.919] [quiver_database_0] [info] Migration 29 applied successfully
-[2026-12-02 17:06:11.919] [quiver_database_0] [info] Applying migration 30
-[2026-12-02 17:06:11.919] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.928] [quiver_database_0] [debug] Set database version to 30
-[2026-12-02 17:06:11.929] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.929] [quiver_database_0] [info] Migration 30 applied successfully
-[2026-12-02 17:06:11.929] [quiver_database_0] [info] Applying migration 31
-[2026-12-02 17:06:11.929] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.942] [quiver_database_0] [debug] Set database version to 31
-[2026-12-02 17:06:11.943] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.943] [quiver_database_0] [info] Migration 31 applied successfully
-[2026-12-02 17:06:11.943] [quiver_database_0] [info] Applying migration 32
-[2026-12-02 17:06:11.943] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.951] [quiver_database_0] [debug] Set database version to 32
-[2026-12-02 17:06:11.952] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.952] [quiver_database_0] [info] Migration 32 applied successfully
-[2026-12-02 17:06:11.952] [quiver_database_0] [info] Applying migration 33
-[2026-12-02 17:06:11.952] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.958] [quiver_database_0] [debug] Set database version to 33
-[2026-12-02 17:06:11.959] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.959] [quiver_database_0] [info] Migration 33 applied successfully
-[2026-12-02 17:06:11.959] [quiver_database_0] [info] Applying migration 34
-[2026-12-02 17:06:11.959] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.960] [quiver_database_0] [debug] Set database version to 34
-[2026-12-02 17:06:11.960] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.960] [quiver_database_0] [info] Migration 34 applied successfully
-[2026-12-02 17:06:11.960] [quiver_database_0] [info] Applying migration 35
-[2026-12-02 17:06:11.960] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.968] [quiver_database_0] [debug] Set database version to 35
-[2026-12-02 17:06:11.969] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.969] [quiver_database_0] [info] Migration 35 applied successfully
-[2026-12-02 17:06:11.969] [quiver_database_0] [info] Applying migration 36
-[2026-12-02 17:06:11.969] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.970] [quiver_database_0] [debug] Set database version to 36
-[2026-12-02 17:06:11.970] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.970] [quiver_database_0] [info] Migration 36 applied successfully
-[2026-12-02 17:06:11.970] [quiver_database_0] [info] Applying migration 37
-[2026-12-02 17:06:11.970] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.971] [quiver_database_0] [debug] Set database version to 37
-[2026-12-02 17:06:11.972] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.972] [quiver_database_0] [info] Migration 37 applied successfully
-[2026-12-02 17:06:11.972] [quiver_database_0] [info] Applying migration 38
-[2026-12-02 17:06:11.972] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.975] [quiver_database_0] [debug] Set database version to 38
-[2026-12-02 17:06:11.976] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.976] [quiver_database_0] [info] Migration 38 applied successfully
-[2026-12-02 17:06:11.976] [quiver_database_0] [info] Applying migration 39
-[2026-12-02 17:06:11.976] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.976] [quiver_database_0] [debug] Set database version to 39
-[2026-12-02 17:06:11.977] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.977] [quiver_database_0] [info] Migration 39 applied successfully
-[2026-12-02 17:06:11.977] [quiver_database_0] [info] Applying migration 40
-[2026-12-02 17:06:11.977] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.979] [quiver_database_0] [debug] Set database version to 40
-[2026-12-02 17:06:11.980] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.980] [quiver_database_0] [info] Migration 40 applied successfully
-[2026-12-02 17:06:11.980] [quiver_database_0] [info] Applying migration 41
-[2026-12-02 17:06:11.980] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.981] [quiver_database_0] [debug] Set database version to 41
-[2026-12-02 17:06:11.981] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.981] [quiver_database_0] [info] Migration 41 applied successfully
-[2026-12-02 17:06:11.981] [quiver_database_0] [info] Applying migration 42
-[2026-12-02 17:06:11.982] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:11.986] [quiver_database_0] [debug] Set database version to 42
-[2026-12-02 17:06:11.987] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:11.987] [quiver_database_0] [info] Migration 42 applied successfully
-[2026-12-02 17:06:11.989] [quiver_database_0] [info] All migrations applied successfully. Database now at version 42
-[2026-12-02 17:06:12.052] [quiver_database_0] [debug] Creating element in collection: Configuration
-[2026-12-02 17:06:12.052] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.052] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:12.052] [quiver_database_0] [debug] Inserted 1 vector rows into Configuration_vector_subperiod_duration
-[2026-12-02 17:06:12.053] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.053] [quiver_database_0] [info] Created element 1 in Configuration
-[2026-12-02 17:06:12.090] [quiver_database_0] [debug] Creating element in collection: Bus
-[2026-12-02 17:06:12.090] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.090] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:12.091] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.091] [quiver_database_0] [info] Created element 1 in Bus
-[2026-12-02 17:06:12.106] [quiver_database_0] [debug] Creating element in collection: Zone
-[2026-12-02 17:06:12.106] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.106] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:12.107] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.107] [quiver_database_0] [info] Created element 1 in Zone
-[2026-12-02 17:06:12.119] [quiver_database_0] [debug] Updating relation Bus.Zone (id) for id 1
-[2026-12-02 17:06:12.119] [quiver_database_0] [debug] Updating element 1 in collection: Bus
-[2026-12-02 17:06:12.119] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.120] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.120] [quiver_database_0] [info] Updated element 1 in Bus
-[2026-12-02 17:06:12.120] [quiver_database_0] [info] Updated relation Bus.zone_id for id 1
-[2026-12-02 17:06:12.135] [quiver_database_0] [debug] Creating element in collection: AssetOwner
-[2026-12-02 17:06:12.135] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.135] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:12.136] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.136] [quiver_database_0] [info] Created element 1 in AssetOwner
-[2026-12-02 17:06:12.136] [quiver_database_0] [debug] Creating element in collection: AssetOwner
-[2026-12-02 17:06:12.136] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.137] [quiver_database_0] [debug] Inserted element with id: 2
-[2026-12-02 17:06:12.137] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.137] [quiver_database_0] [info] Created element 2 in AssetOwner
-[2026-12-02 17:06:12.187] [quiver_database_0] [debug] Creating element in collection: BiddingGroup
-[2026-12-02 17:06:12.187] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.187] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:12.187] [quiver_database_0] [debug] Inserted 1 set rows into BiddingGroup_set_markup
-[2026-12-02 17:06:12.188] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.188] [quiver_database_0] [info] Created element 1 in BiddingGroup
-[2026-12-02 17:06:12.189] [quiver_database_0] [debug] Creating element in collection: BiddingGroup
-[2026-12-02 17:06:12.189] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.189] [quiver_database_0] [debug] Inserted element with id: 2
-[2026-12-02 17:06:12.189] [quiver_database_0] [debug] Inserted 1 set rows into BiddingGroup_set_markup
-[2026-12-02 17:06:12.190] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.190] [quiver_database_0] [info] Created element 2 in BiddingGroup
-[2026-12-02 17:06:12.582] [quiver_database_0] [debug] Creating element in collection: DemandUnit
-[2026-12-02 17:06:12.582] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:12.582] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:12.583] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:12.583] [quiver_database_0] [info] Created element 1 in DemandUnit
-[2026-12-02 17:06:13.079] [quiver_database_0] [debug] Updating time series DemandUnit.parameters for id 1 with 1 rows
-[2026-12-02 17:06:13.079] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.080] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.080] [quiver_database_0] [info] Updated time series DemandUnit.parameters for id 1 with 1 rows
-[2026-12-02 17:06:13.082] [quiver_database_0] [debug] Creating element in collection: DemandUnit
-[2026-12-02 17:06:13.082] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.082] [quiver_database_0] [debug] Inserted element with id: 2
-[2026-12-02 17:06:13.082] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.082] [quiver_database_0] [info] Created element 2 in DemandUnit
-[2026-12-02 17:06:13.082] [quiver_database_0] [debug] Updating time series DemandUnit.parameters for id 2 with 1 rows
-[2026-12-02 17:06:13.082] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.083] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.083] [quiver_database_0] [info] Updated time series DemandUnit.parameters for id 2 with 1 rows
-[2026-12-02 17:06:13.084] [quiver_database_0] [debug] Creating element in collection: DemandUnit
-[2026-12-02 17:06:13.084] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.084] [quiver_database_0] [debug] Inserted element with id: 3
-[2026-12-02 17:06:13.085] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.085] [quiver_database_0] [info] Created element 3 in DemandUnit
-[2026-12-02 17:06:13.085] [quiver_database_0] [debug] Updating time series DemandUnit.parameters for id 3 with 1 rows
-[2026-12-02 17:06:13.085] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.085] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.085] [quiver_database_0] [info] Updated time series DemandUnit.parameters for id 3 with 1 rows
-[2026-12-02 17:06:13.174] [quiver_database_0] [debug] Creating element in collection: RenewableUnit
-[2026-12-02 17:06:13.174] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.174] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:13.175] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.175] [quiver_database_0] [info] Created element 1 in RenewableUnit
-[2026-12-02 17:06:13.456] [quiver_database_0] [debug] Updating time series RenewableUnit.parameters for id 1 with 1 rows
-[2026-12-02 17:06:13.456] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.457] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.457] [quiver_database_0] [info] Updated time series RenewableUnit.parameters for id 1 with 1 rows
-[2026-12-02 17:06:13.515] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
-[2026-12-02 17:06:13.515] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.515] [quiver_database_0] [debug] Inserted element with id: 1
-[2026-12-02 17:06:13.517] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.517] [quiver_database_0] [info] Created element 1 in ThermalUnit
-[2026-12-02 17:06:13.755] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 1 with 1 rows
-[2026-12-02 17:06:13.755] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.756] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.756] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 1 with 1 rows
-[2026-12-02 17:06:13.758] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
-[2026-12-02 17:06:13.758] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.758] [quiver_database_0] [debug] Inserted element with id: 2
-[2026-12-02 17:06:13.759] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.759] [quiver_database_0] [info] Created element 2 in ThermalUnit
-[2026-12-02 17:06:13.759] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 2 with 1 rows
-[2026-12-02 17:06:13.759] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.760] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.760] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 2 with 1 rows
-[2026-12-02 17:06:13.760] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
-[2026-12-02 17:06:13.760] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.761] [quiver_database_0] [debug] Inserted element with id: 3
-[2026-12-02 17:06:13.761] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.761] [quiver_database_0] [info] Created element 3 in ThermalUnit
-[2026-12-02 17:06:13.761] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 3 with 1 rows
-[2026-12-02 17:06:13.761] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.762] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.762] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 3 with 1 rows
-[2026-12-02 17:06:13.763] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
-[2026-12-02 17:06:13.763] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.763] [quiver_database_0] [debug] Inserted element with id: 4
-[2026-12-02 17:06:13.764] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.764] [quiver_database_0] [info] Created element 4 in ThermalUnit
-[2026-12-02 17:06:13.764] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 4 with 1 rows
-[2026-12-02 17:06:13.764] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.764] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.764] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 4 with 1 rows
-[2026-12-02 17:06:13.765] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
-[2026-12-02 17:06:13.765] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.765] [quiver_database_0] [debug] Inserted element with id: 5
-[2026-12-02 17:06:13.766] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.766] [quiver_database_0] [info] Created element 5 in ThermalUnit
-[2026-12-02 17:06:13.766] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 5 with 1 rows
-[2026-12-02 17:06:13.766] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.767] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.767] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 5 with 1 rows
-[2026-12-02 17:06:13.768] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
-[2026-12-02 17:06:13.768] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.768] [quiver_database_0] [debug] Inserted element with id: 6
-[2026-12-02 17:06:13.768] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.768] [quiver_database_0] [info] Created element 6 in ThermalUnit
-[2026-12-02 17:06:13.768] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 6 with 1 rows
-[2026-12-02 17:06:13.768] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:13.769] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:13.769] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 6 with 1 rows
-[2026-12-02 17:06:16.495] [quiver_database_0] [debug] Updating time series files for collection: RenewableUnit
-[2026-12-02 17:06:16.495] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:16.496] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:16.496] [quiver_database_0] [info] Updated time series files for collection: RenewableUnit
-[2026-12-02 17:06:16.520] [quiver_database_0] [debug] Updating time series files for collection: DemandUnit
-[2026-12-02 17:06:16.520] [quiver_database_0] [debug] Transaction started
-[2026-12-02 17:06:16.521] [quiver_database_0] [debug] Transaction committed
-[2026-12-02 17:06:16.521] [quiver_database_0] [info] Updated time series files for collection: DemandUnit
-[2026-12-02 17:06:16.528] [quiver_database_0] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_1/study.iara
-[2026-12-02 17:06:16.528] [quiver_database_0] [info] Database closed
+[2026-12-03 20:18:19.530] [quiver_database_0] [debug] Opening database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_1/study.iara
+[2026-12-03 20:18:19.530] [quiver_database_0] [debug] Database opened successfully, foreign keys enabled
+[2026-12-03 20:18:19.530] [quiver_database_0] [info] Database opened successfully: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_1/study.iara
+[2026-12-03 20:18:19.530] [quiver_database_0] [info] Applying 43 pending migration(s) from version 0 to 43
+[2026-12-03 20:18:19.530] [quiver_database_0] [info] Applying migration 1
+[2026-12-03 20:18:19.530] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.532] [quiver_database_0] [debug] Set database version to 1
+[2026-12-03 20:18:19.535] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.535] [quiver_database_0] [info] Migration 1 applied successfully
+[2026-12-03 20:18:19.535] [quiver_database_0] [info] Applying migration 2
+[2026-12-03 20:18:19.535] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.601] [quiver_database_0] [debug] Set database version to 2
+[2026-12-03 20:18:19.603] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.603] [quiver_database_0] [info] Migration 2 applied successfully
+[2026-12-03 20:18:19.603] [quiver_database_0] [info] Applying migration 3
+[2026-12-03 20:18:19.604] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.640] [quiver_database_0] [debug] Set database version to 3
+[2026-12-03 20:18:19.642] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.642] [quiver_database_0] [info] Migration 3 applied successfully
+[2026-12-03 20:18:19.642] [quiver_database_0] [info] Applying migration 4
+[2026-12-03 20:18:19.642] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.656] [quiver_database_0] [debug] Set database version to 4
+[2026-12-03 20:18:19.657] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.657] [quiver_database_0] [info] Migration 4 applied successfully
+[2026-12-03 20:18:19.657] [quiver_database_0] [info] Applying migration 5
+[2026-12-03 20:18:19.657] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.658] [quiver_database_0] [debug] Set database version to 5
+[2026-12-03 20:18:19.659] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.659] [quiver_database_0] [info] Migration 5 applied successfully
+[2026-12-03 20:18:19.659] [quiver_database_0] [info] Applying migration 6
+[2026-12-03 20:18:19.659] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.661] [quiver_database_0] [debug] Set database version to 6
+[2026-12-03 20:18:19.663] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.663] [quiver_database_0] [info] Migration 6 applied successfully
+[2026-12-03 20:18:19.663] [quiver_database_0] [info] Applying migration 7
+[2026-12-03 20:18:19.663] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.666] [quiver_database_0] [debug] Set database version to 7
+[2026-12-03 20:18:19.667] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.667] [quiver_database_0] [info] Migration 7 applied successfully
+[2026-12-03 20:18:19.667] [quiver_database_0] [info] Applying migration 8
+[2026-12-03 20:18:19.667] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.668] [quiver_database_0] [debug] Set database version to 8
+[2026-12-03 20:18:19.670] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.670] [quiver_database_0] [info] Migration 8 applied successfully
+[2026-12-03 20:18:19.670] [quiver_database_0] [info] Applying migration 9
+[2026-12-03 20:18:19.670] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.672] [quiver_database_0] [debug] Set database version to 9
+[2026-12-03 20:18:19.673] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.673] [quiver_database_0] [info] Migration 9 applied successfully
+[2026-12-03 20:18:19.673] [quiver_database_0] [info] Applying migration 10
+[2026-12-03 20:18:19.673] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.673] [quiver_database_0] [debug] Set database version to 10
+[2026-12-03 20:18:19.674] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.674] [quiver_database_0] [info] Migration 10 applied successfully
+[2026-12-03 20:18:19.674] [quiver_database_0] [info] Applying migration 11
+[2026-12-03 20:18:19.674] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.675] [quiver_database_0] [debug] Set database version to 11
+[2026-12-03 20:18:19.679] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.679] [quiver_database_0] [info] Migration 11 applied successfully
+[2026-12-03 20:18:19.679] [quiver_database_0] [info] Applying migration 12
+[2026-12-03 20:18:19.679] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.683] [quiver_database_0] [debug] Set database version to 12
+[2026-12-03 20:18:19.684] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.684] [quiver_database_0] [info] Migration 12 applied successfully
+[2026-12-03 20:18:19.684] [quiver_database_0] [info] Applying migration 13
+[2026-12-03 20:18:19.684] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.685] [quiver_database_0] [debug] Set database version to 13
+[2026-12-03 20:18:19.686] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.686] [quiver_database_0] [info] Migration 13 applied successfully
+[2026-12-03 20:18:19.686] [quiver_database_0] [info] Applying migration 14
+[2026-12-03 20:18:19.686] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.687] [quiver_database_0] [debug] Set database version to 14
+[2026-12-03 20:18:19.689] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.689] [quiver_database_0] [info] Migration 14 applied successfully
+[2026-12-03 20:18:19.689] [quiver_database_0] [info] Applying migration 15
+[2026-12-03 20:18:19.689] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.691] [quiver_database_0] [debug] Set database version to 15
+[2026-12-03 20:18:19.692] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.692] [quiver_database_0] [info] Migration 15 applied successfully
+[2026-12-03 20:18:19.692] [quiver_database_0] [info] Applying migration 16
+[2026-12-03 20:18:19.692] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.693] [quiver_database_0] [debug] Set database version to 16
+[2026-12-03 20:18:19.694] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.694] [quiver_database_0] [info] Migration 16 applied successfully
+[2026-12-03 20:18:19.694] [quiver_database_0] [info] Applying migration 17
+[2026-12-03 20:18:19.694] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.694] [quiver_database_0] [debug] Set database version to 17
+[2026-12-03 20:18:19.696] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.696] [quiver_database_0] [info] Migration 17 applied successfully
+[2026-12-03 20:18:19.696] [quiver_database_0] [info] Applying migration 18
+[2026-12-03 20:18:19.696] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.705] [quiver_database_0] [debug] Set database version to 18
+[2026-12-03 20:18:19.707] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.707] [quiver_database_0] [info] Migration 18 applied successfully
+[2026-12-03 20:18:19.707] [quiver_database_0] [info] Applying migration 19
+[2026-12-03 20:18:19.707] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.711] [quiver_database_0] [debug] Set database version to 19
+[2026-12-03 20:18:19.713] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.713] [quiver_database_0] [info] Migration 19 applied successfully
+[2026-12-03 20:18:19.713] [quiver_database_0] [info] Applying migration 20
+[2026-12-03 20:18:19.713] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.719] [quiver_database_0] [debug] Set database version to 20
+[2026-12-03 20:18:19.720] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.720] [quiver_database_0] [info] Migration 20 applied successfully
+[2026-12-03 20:18:19.720] [quiver_database_0] [info] Applying migration 21
+[2026-12-03 20:18:19.720] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.723] [quiver_database_0] [debug] Set database version to 21
+[2026-12-03 20:18:19.725] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.725] [quiver_database_0] [info] Migration 21 applied successfully
+[2026-12-03 20:18:19.725] [quiver_database_0] [info] Applying migration 22
+[2026-12-03 20:18:19.725] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.726] [quiver_database_0] [debug] Set database version to 22
+[2026-12-03 20:18:19.728] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.728] [quiver_database_0] [info] Migration 22 applied successfully
+[2026-12-03 20:18:19.728] [quiver_database_0] [info] Applying migration 23
+[2026-12-03 20:18:19.728] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.728] [quiver_database_0] [debug] Set database version to 23
+[2026-12-03 20:18:19.729] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.729] [quiver_database_0] [info] Migration 23 applied successfully
+[2026-12-03 20:18:19.729] [quiver_database_0] [info] Applying migration 24
+[2026-12-03 20:18:19.729] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.743] [quiver_database_0] [debug] Set database version to 24
+[2026-12-03 20:18:19.745] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.745] [quiver_database_0] [info] Migration 24 applied successfully
+[2026-12-03 20:18:19.745] [quiver_database_0] [info] Applying migration 25
+[2026-12-03 20:18:19.745] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.749] [quiver_database_0] [debug] Set database version to 25
+[2026-12-03 20:18:19.750] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.750] [quiver_database_0] [info] Migration 25 applied successfully
+[2026-12-03 20:18:19.750] [quiver_database_0] [info] Applying migration 26
+[2026-12-03 20:18:19.750] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.751] [quiver_database_0] [debug] Set database version to 26
+[2026-12-03 20:18:19.752] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.752] [quiver_database_0] [info] Migration 26 applied successfully
+[2026-12-03 20:18:19.752] [quiver_database_0] [info] Applying migration 27
+[2026-12-03 20:18:19.752] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.753] [quiver_database_0] [debug] Set database version to 27
+[2026-12-03 20:18:19.754] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.754] [quiver_database_0] [info] Migration 27 applied successfully
+[2026-12-03 20:18:19.754] [quiver_database_0] [info] Applying migration 28
+[2026-12-03 20:18:19.754] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.755] [quiver_database_0] [debug] Set database version to 28
+[2026-12-03 20:18:19.756] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.756] [quiver_database_0] [info] Migration 28 applied successfully
+[2026-12-03 20:18:19.756] [quiver_database_0] [info] Applying migration 29
+[2026-12-03 20:18:19.756] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.758] [quiver_database_0] [debug] Set database version to 29
+[2026-12-03 20:18:19.760] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.760] [quiver_database_0] [info] Migration 29 applied successfully
+[2026-12-03 20:18:19.760] [quiver_database_0] [info] Applying migration 30
+[2026-12-03 20:18:19.760] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.769] [quiver_database_0] [debug] Set database version to 30
+[2026-12-03 20:18:19.770] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.770] [quiver_database_0] [info] Migration 30 applied successfully
+[2026-12-03 20:18:19.770] [quiver_database_0] [info] Applying migration 31
+[2026-12-03 20:18:19.770] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.784] [quiver_database_0] [debug] Set database version to 31
+[2026-12-03 20:18:19.785] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.785] [quiver_database_0] [info] Migration 31 applied successfully
+[2026-12-03 20:18:19.785] [quiver_database_0] [info] Applying migration 32
+[2026-12-03 20:18:19.785] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.794] [quiver_database_0] [debug] Set database version to 32
+[2026-12-03 20:18:19.795] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.795] [quiver_database_0] [info] Migration 32 applied successfully
+[2026-12-03 20:18:19.795] [quiver_database_0] [info] Applying migration 33
+[2026-12-03 20:18:19.795] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.801] [quiver_database_0] [debug] Set database version to 33
+[2026-12-03 20:18:19.803] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.803] [quiver_database_0] [info] Migration 33 applied successfully
+[2026-12-03 20:18:19.803] [quiver_database_0] [info] Applying migration 34
+[2026-12-03 20:18:19.803] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.803] [quiver_database_0] [debug] Set database version to 34
+[2026-12-03 20:18:19.804] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.804] [quiver_database_0] [info] Migration 34 applied successfully
+[2026-12-03 20:18:19.804] [quiver_database_0] [info] Applying migration 35
+[2026-12-03 20:18:19.805] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.812] [quiver_database_0] [debug] Set database version to 35
+[2026-12-03 20:18:19.813] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.813] [quiver_database_0] [info] Migration 35 applied successfully
+[2026-12-03 20:18:19.813] [quiver_database_0] [info] Applying migration 36
+[2026-12-03 20:18:19.813] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.814] [quiver_database_0] [debug] Set database version to 36
+[2026-12-03 20:18:19.816] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.816] [quiver_database_0] [info] Migration 36 applied successfully
+[2026-12-03 20:18:19.816] [quiver_database_0] [info] Applying migration 37
+[2026-12-03 20:18:19.816] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.816] [quiver_database_0] [debug] Set database version to 37
+[2026-12-03 20:18:19.818] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.818] [quiver_database_0] [info] Migration 37 applied successfully
+[2026-12-03 20:18:19.818] [quiver_database_0] [info] Applying migration 38
+[2026-12-03 20:18:19.818] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.822] [quiver_database_0] [debug] Set database version to 38
+[2026-12-03 20:18:19.823] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.823] [quiver_database_0] [info] Migration 38 applied successfully
+[2026-12-03 20:18:19.823] [quiver_database_0] [info] Applying migration 39
+[2026-12-03 20:18:19.823] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.823] [quiver_database_0] [debug] Set database version to 39
+[2026-12-03 20:18:19.824] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.824] [quiver_database_0] [info] Migration 39 applied successfully
+[2026-12-03 20:18:19.824] [quiver_database_0] [info] Applying migration 40
+[2026-12-03 20:18:19.824] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.827] [quiver_database_0] [debug] Set database version to 40
+[2026-12-03 20:18:19.828] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.828] [quiver_database_0] [info] Migration 40 applied successfully
+[2026-12-03 20:18:19.828] [quiver_database_0] [info] Applying migration 41
+[2026-12-03 20:18:19.828] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.828] [quiver_database_0] [debug] Set database version to 41
+[2026-12-03 20:18:19.830] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.830] [quiver_database_0] [info] Migration 41 applied successfully
+[2026-12-03 20:18:19.830] [quiver_database_0] [info] Applying migration 42
+[2026-12-03 20:18:19.830] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.834] [quiver_database_0] [debug] Set database version to 42
+[2026-12-03 20:18:19.836] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.836] [quiver_database_0] [info] Migration 42 applied successfully
+[2026-12-03 20:18:19.836] [quiver_database_0] [info] Applying migration 43
+[2026-12-03 20:18:19.836] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.839] [quiver_database_0] [debug] Set database version to 43
+[2026-12-03 20:18:19.841] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.841] [quiver_database_0] [info] Migration 43 applied successfully
+[2026-12-03 20:18:19.842] [quiver_database_0] [info] All migrations applied successfully. Database now at version 43
+[2026-12-03 20:18:19.907] [quiver_database_0] [debug] Creating element in collection: Configuration
+[2026-12-03 20:18:19.907] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.907] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:19.907] [quiver_database_0] [debug] Inserted 1 vector rows into Configuration_vector_subperiod_duration
+[2026-12-03 20:18:19.909] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.909] [quiver_database_0] [info] Created element 1 in Configuration
+[2026-12-03 20:18:19.946] [quiver_database_0] [debug] Creating element in collection: Bus
+[2026-12-03 20:18:19.946] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.947] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:19.948] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.948] [quiver_database_0] [info] Created element 1 in Bus
+[2026-12-03 20:18:19.964] [quiver_database_0] [debug] Creating element in collection: Zone
+[2026-12-03 20:18:19.964] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.964] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:19.966] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.966] [quiver_database_0] [info] Created element 1 in Zone
+[2026-12-03 20:18:19.978] [quiver_database_0] [debug] Updating relation Bus.Zone (id) for id 1
+[2026-12-03 20:18:19.978] [quiver_database_0] [debug] Updating element 1 in collection: Bus
+[2026-12-03 20:18:19.978] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.980] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.980] [quiver_database_0] [info] Updated element 1 in Bus
+[2026-12-03 20:18:19.980] [quiver_database_0] [info] Updated relation Bus.zone_id for id 1
+[2026-12-03 20:18:19.996] [quiver_database_0] [debug] Creating element in collection: AssetOwner
+[2026-12-03 20:18:19.996] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.996] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:19.998] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:19.998] [quiver_database_0] [info] Created element 1 in AssetOwner
+[2026-12-03 20:18:19.998] [quiver_database_0] [debug] Creating element in collection: AssetOwner
+[2026-12-03 20:18:19.998] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:19.998] [quiver_database_0] [debug] Inserted element with id: 2
+[2026-12-03 20:18:20.000] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.000] [quiver_database_0] [info] Created element 2 in AssetOwner
+[2026-12-03 20:18:20.051] [quiver_database_0] [debug] Creating element in collection: BiddingGroup
+[2026-12-03 20:18:20.052] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.052] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:20.052] [quiver_database_0] [debug] Inserted 1 set rows into BiddingGroup_set_markup
+[2026-12-03 20:18:20.053] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.053] [quiver_database_0] [info] Created element 1 in BiddingGroup
+[2026-12-03 20:18:20.054] [quiver_database_0] [debug] Creating element in collection: BiddingGroup
+[2026-12-03 20:18:20.054] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.054] [quiver_database_0] [debug] Inserted element with id: 2
+[2026-12-03 20:18:20.054] [quiver_database_0] [debug] Inserted 1 set rows into BiddingGroup_set_markup
+[2026-12-03 20:18:20.056] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.056] [quiver_database_0] [info] Created element 2 in BiddingGroup
+[2026-12-03 20:18:20.453] [quiver_database_0] [debug] Creating element in collection: DemandUnit
+[2026-12-03 20:18:20.453] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.453] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:20.455] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.455] [quiver_database_0] [info] Created element 1 in DemandUnit
+[2026-12-03 20:18:20.915] [quiver_database_0] [debug] Updating time series DemandUnit.parameters for id 1 with 1 rows
+[2026-12-03 20:18:20.915] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.917] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.917] [quiver_database_0] [info] Updated time series DemandUnit.parameters for id 1 with 1 rows
+[2026-12-03 20:18:20.918] [quiver_database_0] [debug] Creating element in collection: DemandUnit
+[2026-12-03 20:18:20.918] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.918] [quiver_database_0] [debug] Inserted element with id: 2
+[2026-12-03 20:18:20.919] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.919] [quiver_database_0] [info] Created element 2 in DemandUnit
+[2026-12-03 20:18:20.920] [quiver_database_0] [debug] Updating time series DemandUnit.parameters for id 2 with 1 rows
+[2026-12-03 20:18:20.920] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.921] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.921] [quiver_database_0] [info] Updated time series DemandUnit.parameters for id 2 with 1 rows
+[2026-12-03 20:18:20.922] [quiver_database_0] [debug] Creating element in collection: DemandUnit
+[2026-12-03 20:18:20.922] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.922] [quiver_database_0] [debug] Inserted element with id: 3
+[2026-12-03 20:18:20.923] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.923] [quiver_database_0] [info] Created element 3 in DemandUnit
+[2026-12-03 20:18:20.923] [quiver_database_0] [debug] Updating time series DemandUnit.parameters for id 3 with 1 rows
+[2026-12-03 20:18:20.923] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:20.924] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:20.924] [quiver_database_0] [info] Updated time series DemandUnit.parameters for id 3 with 1 rows
+[2026-12-03 20:18:21.016] [quiver_database_0] [debug] Creating element in collection: RenewableUnit
+[2026-12-03 20:18:21.016] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.016] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:21.018] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.018] [quiver_database_0] [info] Created element 1 in RenewableUnit
+[2026-12-03 20:18:21.287] [quiver_database_0] [debug] Updating time series RenewableUnit.parameters for id 1 with 1 rows
+[2026-12-03 20:18:21.287] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.289] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.289] [quiver_database_0] [info] Updated time series RenewableUnit.parameters for id 1 with 1 rows
+[2026-12-03 20:18:21.349] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
+[2026-12-03 20:18:21.349] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.349] [quiver_database_0] [debug] Inserted element with id: 1
+[2026-12-03 20:18:21.351] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.351] [quiver_database_0] [info] Created element 1 in ThermalUnit
+[2026-12-03 20:18:21.571] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 1 with 1 rows
+[2026-12-03 20:18:21.571] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.573] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.573] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 1 with 1 rows
+[2026-12-03 20:18:21.574] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
+[2026-12-03 20:18:21.574] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.574] [quiver_database_0] [debug] Inserted element with id: 2
+[2026-12-03 20:18:21.575] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.575] [quiver_database_0] [info] Created element 2 in ThermalUnit
+[2026-12-03 20:18:21.575] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 2 with 1 rows
+[2026-12-03 20:18:21.576] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.577] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.577] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 2 with 1 rows
+[2026-12-03 20:18:21.578] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
+[2026-12-03 20:18:21.578] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.578] [quiver_database_0] [debug] Inserted element with id: 3
+[2026-12-03 20:18:21.580] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.580] [quiver_database_0] [info] Created element 3 in ThermalUnit
+[2026-12-03 20:18:21.580] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 3 with 1 rows
+[2026-12-03 20:18:21.580] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.581] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.581] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 3 with 1 rows
+[2026-12-03 20:18:21.582] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
+[2026-12-03 20:18:21.582] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.582] [quiver_database_0] [debug] Inserted element with id: 4
+[2026-12-03 20:18:21.583] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.583] [quiver_database_0] [info] Created element 4 in ThermalUnit
+[2026-12-03 20:18:21.583] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 4 with 1 rows
+[2026-12-03 20:18:21.583] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.585] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.585] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 4 with 1 rows
+[2026-12-03 20:18:21.585] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
+[2026-12-03 20:18:21.585] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.585] [quiver_database_0] [debug] Inserted element with id: 5
+[2026-12-03 20:18:21.587] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.587] [quiver_database_0] [info] Created element 5 in ThermalUnit
+[2026-12-03 20:18:21.587] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 5 with 1 rows
+[2026-12-03 20:18:21.587] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.588] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.588] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 5 with 1 rows
+[2026-12-03 20:18:21.589] [quiver_database_0] [debug] Creating element in collection: ThermalUnit
+[2026-12-03 20:18:21.589] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.589] [quiver_database_0] [debug] Inserted element with id: 6
+[2026-12-03 20:18:21.590] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.590] [quiver_database_0] [info] Created element 6 in ThermalUnit
+[2026-12-03 20:18:21.590] [quiver_database_0] [debug] Updating time series ThermalUnit.parameters for id 6 with 1 rows
+[2026-12-03 20:18:21.590] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:21.591] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:21.591] [quiver_database_0] [info] Updated time series ThermalUnit.parameters for id 6 with 1 rows
+[2026-12-03 20:18:24.339] [quiver_database_0] [debug] Updating time series files for collection: RenewableUnit
+[2026-12-03 20:18:24.339] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:24.341] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:24.341] [quiver_database_0] [info] Updated time series files for collection: RenewableUnit
+[2026-12-03 20:18:24.366] [quiver_database_0] [debug] Updating time series files for collection: DemandUnit
+[2026-12-03 20:18:24.366] [quiver_database_0] [debug] Transaction started
+[2026-12-03 20:18:24.368] [quiver_database_0] [debug] Transaction committed
+[2026-12-03 20:18:24.368] [quiver_database_0] [info] Updated time series files for collection: DemandUnit
+[2026-12-03 20:18:24.375] [quiver_database_0] [debug] Closing database: /home/runner/work/IARA.jl/IARA.jl/docs/build/tutorial/data/case_1/study.iara
+[2026-12-03 20:18:24.376] [quiver_database_0] [info] Database closed

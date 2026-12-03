@@ -8,6 +8,20 @@
 # See https://github.com/psrenergy/IARA.jl
 #############################################################################
 
+"""
+    clear_highs_solver_data!(model::JuMP.Model)
+
+Clear the solution data (basis, factorization) kept by the inner HiGHS instance, keeping the model.
+Does nothing when the optimizer is not HiGHS.
+"""
+function clear_highs_solver_data!(model::JuMP.Model)
+    inner = backend(model).optimizer.model.optimizer
+    if inner isa HiGHS.Optimizer
+        HiGHS.Highs_clearSolver(inner)
+    end
+    return nothing
+end
+
 function build_model(
     inputs::Inputs,
     run_time_options::RunTimeOptions,
@@ -96,11 +110,21 @@ function train_model!(model::ProblemModel, inputs::Inputs, run_time_options::Run
     # different trajectories, stops at a different iteration, and produces
     # different cuts (and therefore different simulation outputs).
     Random.seed!(1234)
+    # train_mincost_forward_pass_max_depth truncates each forward pass to that many nodes. With a
+    # realistic discount the cyclic graph almost never terminates on its own, so the forward
+    # pass would cover hundreds of periods. Zero keeps the SDDP.jl default (no limit).
+    max_depth = train_mincost_forward_pass_max_depth(inputs)
+    if max_depth > 0
+        @info("SDDP forward pass truncated to $max_depth nodes (train_mincost_forward_pass_max_depth).")
+    end
+    # The stopping rule simulates the policy too, so it gets the same truncation.
+    sampling_scheme = SDDP.InSampleMonteCarlo(; max_depth = max_depth)
     SDDP.train(
         model.policy_graph;
+        sampling_scheme = sampling_scheme,
         risk_measure = build_risk_measure(inputs),
         stopping_rules = [
-            SDDP.SimulationStoppingRule(),
+            SDDP.SimulationStoppingRule(; sampling_scheme = sampling_scheme),
         ],
         iteration_limit = train_mincost_iteration_limit(inputs),
         time_limit = train_mincost_time_limit_sec(inputs),
@@ -339,6 +363,17 @@ function set_custom_hook(
     end
 
     function all_optimize_hooks(model)
+        # The clearing models reuse the same HiGHS instance across periods. Its leftover solver
+        # data (basis, factorization, scaling) can make the simplex stall, and it makes the chosen
+        # optimum depend on the previous periods. Clear it so each solve depends only on the
+        # current LP. The model itself (constraints, bounds and the period data) is not touched.
+        # The reference curve model is rebuilt every period, so its warm start is kept.
+        # Policy training (SDDP) solves the same LP many times with different noise and relies on
+        # the warm start, so the clearing only applies to market clearing runs.
+        if market_clearing_clear_solver_data(inputs) && is_market_clearing(inputs) &&
+           !is_reference_curve(inputs, run_time_options)
+            clear_highs_solver_data!(model)
+        end
         if integer_variable_representation(inputs, run_time_options) ==
            Configurations_IntegerVariableRepresentation.CALCULATE_NORMALLY
             fix_integer_variables_hook(model)

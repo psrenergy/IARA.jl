@@ -549,9 +549,9 @@ function advanced_validations(inputs::AbstractInputs, thermal_unit::ThermalUnit)
         units_with_initial_conditions = [
             thermal_unit.label[i] for i in 1:length(thermal_unit) if
             has_commitment_initial_condition(thermal_unit, i) ||
-            !is_null(thermal_unit.generation_initial_condition[i]) ||
-            !is_null(thermal_unit.uptime_initial_condition[i]) ||
-            !is_null(thermal_unit.downtime_initial_condition[i])
+            !isnothing(thermal_unit.generation_initial_condition[i]) ||
+            !isnothing(thermal_unit.uptime_initial_condition[i]) ||
+            !isnothing(thermal_unit.downtime_initial_condition[i])
         ]
         if !isempty(units_with_initial_conditions)
             max_labels_to_show = 10
